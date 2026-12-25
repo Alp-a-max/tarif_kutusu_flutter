@@ -1,0 +1,18 @@
+Sebze|Eggplant Tomato Onion Spinach Pepper Cucumber Garlic Carrot Peas Potato Zucchini Mushroom Bell Chili Turnip Celery Cabbage RedOnion
+Meyve|Banana Berry Lemon Apple Avocado Lime
+Süt ve yumurta|Milk Egg Butter Yogurt Cheddar Feta CreamCheese
+Bakliyat|Lentils Chickpeas
+Tahıl ve un|Bulgur Oat Pasta Rice Flour Bread Filo RiceFlour Tarhana
+Et ve balık|Beef
+Ot ve baharat|Mint Cinnamon Herbs Basil Rosemary Salt Black Thyme Clove Coriander Cumin Paprika Dill
+Kiler|Oil Stock Tahini Vinegar Bouillon Soda Mayo Baking Starch Tartar Yeast MeatStock Paste Olive
+Tatlı ve yemiş|Nut Sugar Chocolate Cocoa Rose Pistachio Icing BrownSugar
+Sebze|Broccoli Brokoli;Cauliflower Karnabahar;Leek Pırasa;Chard Pazı;Pumpkin Bal kabağı;Radish Turp;RedPepper Kapya biber;Asparagus Kuşkonmaz;Artichoke Enginar;Okra Bamya;Beans Taze fasulye;Corn Mısır;Beet Pancar;Lettuce Marul;Arugula Roka;Scallion Taze soğan;Shallot Arpacık soğan;OysterMushroom İstiridye mantarı
+Meyve|Orange Portakal;Pear Armut;Peach Şeftali;Cherry Kiraz;Kiwi Kivi;Plum Erik;Grape Üzüm;Mango Mango;Apricot Kayısı;Melon Kavun;Blueberry Yaban mersini;Raspberry Ahududu;Pomegranate Nar;Watermelon Karpuz
+Süt ve yumurta|Labneh Labne;Kashar Kaşar peyniri;Ricotta Lor peyniri;Cream Krema;Strained Süzme yoğurt;Kefir Kefir;Mozzarella Mozzarella;Parmesan Parmesan
+Bakliyat|GreenLentils Yeşil mercimek;WhiteBeans Kuru fasulye;KidneyBeans Barbunya;BlackEyedPeas Börülce;Fava Bakla;YellowLentils Sarı mercimek;Mung Maş fasulyesi
+Tahıl ve un|Penne Kalem makarna;Vermicelli Tel şehriye;Orzo Arpa şehriye;Quinoa Kinoa;Buckwheat Karabuğday;Semolina İrmik;OatFlour Yulaf unu;CornFlour Mısır unu;Breadcrumbs Galeta unu
+Et ve balık|Chicken Tavuk göğsü;Turkey Hindi;Lamb Kuzu eti;Steak Dana kuşbaşı;Salmon Somon;Tuna Ton balığı;Anchovy Hamsi;Shrimp Karides
+Ot ve baharat|Turmeric Zerdeçal;Ginger Zencefil;Sumac Sumak;Cardamom Kakule;Bay Defne yaprağı;GarlicPowder Sarımsak tozu;PepperFlakes Pul biber
+Kiler|Sunflower Ayçiçek yağı;Mustard Hardal;PomegranateSauce Nar ekşisi;Soy Soya sosu;Puree Domates püresi;OatDrink Yulaf içeceği
+Tatlı ve yemiş|PumpkinSeed Kabak çekirdeği;Honey Bal;Hazelnut Fındık;Almond Badem;Date Hurma;Raisin Kuru üzüm;Vanilla Vanilya;Coconut Hindistan cevizi;Sesame Susam;Molasses Pekmez;Flax Keten tohumu

@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+project_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${FLUTTER_SDK:-}" ]; then
+  flutter_bin="$FLUTTER_SDK/bin/flutter"
+elif [ -x "$project_dir/../../work/flutter/bin/flutter" ]; then
+  flutter_bin="$project_dir/../../work/flutter/bin/flutter"
+else
+  flutter_bin=$(command -v flutter || true)
+fi
+if [ -z "$flutter_bin" ] || [ ! -x "$flutter_bin" ]; then
+  echo 'Flutter bulunamadı. FLUTTER_SDK değişkenini ayarlayın veya Flutter’ı PATH’e ekleyin.' >&2
+  exit 1
+fi
+cd "$project_dir"
+exec "$flutter_bin" "$@"

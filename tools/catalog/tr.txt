@@ -1,0 +1,96 @@
+4029|avokado|Guacamole|Meze|4|12|640|Avocado:540 Tomato:30 Lime:18 Chili:12 Salt:4 Oil:18 Garlic:5 Black:1|Limon ve sarımsakla lezzetlenen taneli avokado ezmesi.
+Avokadoyu hazırla|Avokadoları ikiye ayırıp çekirdeklerini çıkar. İçlerini kaşıkla geniş bir kaseye al.|Kabukta yeşil et bırakma.
+Çatalla ez|Misket limonu suyu, sarımsak ve yağı katıp çatalla ez.|Küçük parçalar kalsın.
+Çeşnilendir|İnce kıyılmış domatesi ve acı biberi tuz ve karabiberle ekle. Karıştırıp hemen sun.|Kıvamı kaşıkla alınabilecek kadar koyu olsun.
+4097|tost|Tavada peynirli tost|Kahvaltı|1|8|130|Bread:75 Butter:10 Cheddar:50|Dışı çıtır, ortası erimiş peynirli sıcak sandviç.
+Ekmeği yağla|İki dilim ekmeğin birer yüzüne ince bir kat tereyağı sür.|Yağ köşelere kadar dağılsın.
+Peyniri yerleştir|Dilimlerden birini yağlı tarafı tavaya gelecek şekilde koy. Araya peyniri yerleştir, ikinci dilimi yağlı tarafı üste gelecek şekilde kapat.|Peynir kenarlardan taşmasın.
+Çevirerek kızart|Orta kısık ateşte iki yüzünü de kızart. Peynir eriyince çapraz kes.|İki tarafı eşit renkte olmalı.|4
+6760|limonata|Ev limonatası|İçecek|6|10|1610|Lemon:250 Sugar:160 Water:1200|Taze sıkılmış limon suyuyla altı bardak serinlik.
+Limonları sık|Limonları yıkayıp sık. Süzgeçten geçirerek çekirdeklerini ayır.|Sürahide çekirdek kalmasın.
+Şekeri çöz|Şekeri limon suyuna ekle. Suyun küçük bir kısmını ılık kullanarak karıştır.|Dipte şeker kalmasın.
+Seyrelt ve soğut|Kalan soğuk suyu ekle ve karıştır. Soğuk servis et.|Tadı tüm sürahide dengeli olsun.
+8324|ekmek|Tarçınlı yumurtalı ekmek|Kahvaltı|2|15|205|Egg:50 Milk:60 Bread:100 Butter:10 5:Cinnamon:2 Sugar:3|Süt ve tarçınla yumuşayan, tereyağında kızaran ekmek dilimleri.
+Karışımı çırp|Yumurtayı süt, şeker ve tarçınla geniş bir tabakta çırp.|Ak ve sarı tamamen karışsın.
+Dilimleri ıslat|Ekmeğin iki yüzünü de karışıma batır. Fazlasını süzdür.|Ekmek dağılmadan sıvıyı çeksin.
+Tavada kızart|Tereyağını tavada erit. Orta ateşte iki tarafını çevirerek yumurta tamamen pişene kadar kızart.|Ortasında ıslak yumurta kalmasın.|6
+12749|gazpacho|Soğuk gazpaço|Çorba|4|75|1150|Bread:50 Tomato:450 Bell:225 Cucumber:120 Garlic:4 Onion:60 Vinegar:15 Oil:28 10:Water:240 Salt:3 Black:1|Domates, salatalık ve biberle hazırlanan soğuk İspanyol çorbası.
+Sebzeleri hazırla|Sebzeleri yıka. Domatesleri soy, biberlerin çekirdeklerini ayır. Ekmeği ölçülü suyun bir kısmında yumuşat.|Sebzeleri küçük doğra.
+Pürüzsüzleştir|Sebzeleri ekmek, sarımsak, soğan ve sirkeyle çek. Yağı ve kalan soğuk suyu yavaşça kat. Tuz ve karabiber ekle.|Çorba rahatça akmalı.
+Soğuk servis et|Kapalı kapta buzdolabında dinlendir. Kaselere almadan önce karıştır.|Yüzeyde ayrı yağ tabakası kalmasın.|60
+15237|patatescorba|Sütlü patates çorbası|Çorba|6|35|2420|Potato:900 Milk:720 Onion:140 Carrot:180 Butter:55 Water:720 Bouillon:16 Black:1 Flour:25 Herbs:5 Thyme:1|Havuçlu patates ve sütlü soğan terbiyesiyle hazırlanan çorba.
+Sebzeleri kaynat|Soyulmuş patates ve havucu küp kes. Su ve tavuk bulyonla kaynatıp yumuşayana kadar pişir. Karabiber ekle.|Patates çatalla kolayca bölünsün.|12
+Sütlü tabanı hazırla|Tereyağında doğranmış soğanı yumuşat. Unu katıp karıştır. Sütü azar azar ekleyerek kısık ateşte pişir.|Un topakları kalmasın.|5
+Birleştir|Sebzeleri suyuyla birlikte sütlü karışıma aktar. Maydanoz ve kekikle birkaç dakika daha pişir.|Çorba kaşığın arkasını kaplasın.|5
+18354|baklava|Cevizli baklava|Tatlı|20|125|2300|Filo:454 Nut:480 Sugar:100 Clove:1 Cinnamon:3 Butter:340 Water:600 Sugar:600 Lemon:15|İnce yufka katlarının arasında tarçın ve karanfilli ceviz.
+Şerbeti soğut|Şekerin yedide altısını su ve limon suyuyla kaynat. Yaklaşık on dakika sonra ocaktan alıp soğut.|Şeker tamamen çözünsün.|10
+Katları döşe|Cevizi kalan şeker, tarçın ve öğütülmüş karanfille karıştır. Yağlanmış tepsiye yufkaları aralarına eritilmiş tereyağı sürerek ser. Ortasına cevizli harcı yayıp kalan yufkaları döşe.|Üst kat pürüzsüz olsun.
+Dilimle ve pişir|Baklava biçiminde kes. Önceden ısıtılmış 150 °C fırında altın rengini alıncaya kadar pişir. Sıcak tatlıya soğuk şerbeti gezdirip dinlendir.|Yufka katları belirginleşsin.|90
+21191|sebzecorba|Kök sebze çorbası|Çorba|6|30|2020|Onion:100 Turnip:160 Potato:200 Carrot:100 Celery:160 Water:1500 Bread:45|Şalgam ve kerevizli, kızarmış ekmekle sunulan sebze çorbası.
+Sebzeleri hazırla|Soğanı, şalgamı, patatesi ve havucu soy. Kerevizi yıka, tüm sebzeleri benzer boyda küp kes.|Parçalar kaşığa sığsın.
+Kaynat|Sebzeleri suyla tencereye al. Kaynayınca ısıyı düşürüp yumuşayana kadar pişir.|En sert parça kolayca ezilsin.|20
+Ekmeği ekle|Ekmeği kızartıp küçük parçalara ayır. Kaselere paylaştır ve sıcak çorbayı üzerine dök.|Ekmeği servisten hemen önce ekle.
+33064|naan|Yoğurtlu naan ekmeği|Hamur işi|8|165|790|Flour:450 Yogurt:240 Soda:5 Salt:10 Water:180|Yoğurtlu hamurla hazırlanan yumuşak Hint ekmeği.
+Hamuru yoğur|Un, yoğurt, karbonat ve tuzu karıştır. Suyu birden dökmeden ekleyerek yoğur.|Esnek, ele az yapışan bir hamur elde et.
+Dinlendir|Hamuru nemli bezle örtüp dinlendir. Sekiz bezeye böl ve ince oval biçimde aç.|Yüzeyde kuru kabuk oluşmasın.|120
+Sıcak fırına ver|Yüzeylerini hafifçe suyla nemlendir. Önceden ısıtılmış 240 °C fırında sıcak tepside kabarıp tamamen pişene kadar fırınla.|Yer yer kahverengi kabarcıklar belirsin.|6
+72799|lahana|Lahana salatası|Salata|6|30|820|Mayo:60 Vinegar:50 Cabbage:650 RedOnion:100|Kırmızı soğan ve elma sirkeli sosla gevrek lahana.
+Sosu çırp|Mayoneze elma sirkesini azar azar ekleyerek çırp.|Sos pürüzsüz olsun.
+İnce doğra|Lahananın sert göbeğini çıkarıp yaprakları ince kıy. Kırmızı soğanı yarım ay kes.|Şeritler benzer kalınlıkta olsun.
+Dinlendir|Sebzeleri sosla karıştırıp üzerini kapat. Buzdolabında dinlendir.|Lahana hafif yumuşarken çıtırlığını korusun.|20
+86404|falafel|Nohutlu falafel|Ana yemek|4|35|650|Chickpeas:480 Garlic:12 Herbs:20 Onion:100 Coriander:1 Cumin:2 Chili:1 Baking:4 Flour:50 Oil:70|Maydanoz ve kimyonla lezzetlenen nohut köfteleri.
+Harcı çek|Suyu iyice süzülmüş haşlanmış nohudu soğan, sarımsak ve maydanozla aralıklı çek.|Küçük nohut taneleri seçilebilsin.
+Şekillendir|Baharatları, unu ve kabartma tozunu karıştır. Birer kaşık alıp küçük, yassı köfteler yap.|Harcı sıkınca dağılmamalı.
+Tavada pişir|Yağı tavada orta ateşte ısıt. Köfteleri küçük gruplar halinde çevirerek her tarafı ve içi pişene kadar kızart.|Yüzeyi kızarmış, ortası sıcak olsun.|8
+96976|lokum|Fıstıklı gül lokumu|Tatlı|16|300|650|Sugar:400 Starch:65 Water:360 Tartar:2 Rose:30 6:Pistachio:65 Icing:35|Gül suyu ve Antep fıstığıyla hazırlanıp dilimlenen lokum.
+Şurubu pişir|Şekeri suyun üçte ikisi, krem tartar ve gül suyuyla karıştır. Orta kısık ateşte şeker termometresi 120 °C gösterene kadar kaynat.|Sıcak şuruba elle dokunma.|25
+Kıvam ver|Nişastayı kalan suyla pürüzsüz aç. Şuruba dikkatlice, yavaşça ekle. Kısık ateşte sürekli karıştırarak yoğunlaşıp yarı saydamlaşana kadar pişir. Fıstığı kat.|Karışım spatuladan ağır aksın.
+Dinlendir ve kes|Karışımı pişirme kâğıdı serili ısıya dayanıklı kaba aktar. Tamamen soğuyup sertleşince küplere kes ve pudra şekerine bula.|Dilimler şeklini korusun.|240
+99627|gozleme|Peynirli gözleme|Hamur işi|10|75|1370|Flour:600 Salt:15 Yeast:7 Sugar:4 Water:300 Oil:100 Butter:65 +Feta:350 +Herbs:30|İnce açılmış mayalı hamurda maydanozlu peynir içi.
+Hamuru mayala|Unun ortasını aç. Mayayı şeker ve ılık suyun bir kısmıyla karıştırıp ortasına koy. On dakika sonra tuzu ve kalan suyu ekle, yoğurup örtülü dinlendir.|Hamur yumuşak ve esnek olmalı.|30
+İçini doldur|Ufalanmış peyniri kıyılmış maydanozla karıştır. On bezeyi ince aç, yağla. Kenarları içe katla, bir yarısına harcı yayıp kapat.|Kenarları bastırarak birleştir.
+Tavada çevir|Tereyağı sürdüğün sıcak tavada gözlemeleri sırayla iki yüzü de pişene kadar çevir.|Hamurun üzerinde koyu benekler oluşsun.|4
+99896|ayran|Köpüklü ayran|İçecek|3|5|710|Yogurt:315 Water:400 Salt:2 Mint:1|Yoğurt ve soğuk suyla hazırlanan naneli ayran.
+Yoğurdu aç|Yoğurdu geniş bir sürahiye alıp pürüzsüz olana kadar çırp.|Topak kalmasın.
+Suyu ekle|Soğuk suyu birkaç seferde eklerken çırpmayı sürdür. Tuzu karıştır.|Yoğurt suyla bütünleşsin.
+Köpürt|Kısa süre hızlı çırp. Bardaklara dök ve nane serp.|Üstte ince bir köpük oluşsun.
+105012|waffle|Ev yapımı waffle|Kahvaltı|4|25|710|Sugar:12 Baking:12 Milk:360 Oil:105 Salt:5 Egg:100 Flour:220|Ayrı çırpılan yumurta akıyla kabaran hafif waffle.
+Yumurtaları ayır|Makineyi kullanım talimatına göre ısıt. Yumurta aklarını temiz bir kapta sıkı köpük olana kadar çırp.|Çırpıcıyı kaldırdığında köpük dik durmalı.
+Harcı karıştır|Sarıları çırpıp süt ve yağı ekle. Un, şeker, tuz ve kabartma tozunu kat. Köpüğü spatulayla alttan üste katla.|Karışımın havası sönmesin.
+Pişir|Her seferinde makinenin önerdiği miktarı döküp kapağı kapat. İçi tamamen pişip yüzeyi kızarana kadar bekle.|Waffle yüzeye yapışmadan ayrılmalı.
+108076|sarimsak|Sarımsaklı baget|Yan yemek|6|25|420|Bread:320 Butter:110 Garlic:10|Fırında tereyağı ve sarımsakla kızaran ekmek.
+Bageti kes|Fırını 175 °C’ye ısıt. Bageti boydan ikiye bölüp iç yüzeylerine çapraz kesikler aç.|Dış kabuğu kesip ayırma.
+Yağı hazırla|Sarımsağı ez. Yumuşamış tereyağıyla çatalla karıştırıp kesiklerin içine ve ekmeğin üstüne sür.|Yağ tüm yüzeye yayılsın.
+Fırınla|İki parçayı ayrı ayrı folyoya sar. Orta rafta yaklaşık 15–20 dakika pişirip sıcak sun.|Yağ ekmeğin içine işlemeli.|18
+129340|tarhana|Tarhana çorbası|Çorba|8|25|1790|11:Tarhana:120 MeatStock:1750 Paste:32|Hazır kuru tarhana, salça ve et suyuyla geleneksel çorba.
+Tarhanayı aç|Kuru tarhanayı et suyunun üç bardak kadarıyla tencerede karıştır. Yumuşayana kadar beklet.|Topakları kaşıkla ez.|5
+Salçayı ekle|Domates salçasını karışıma yedir. Kalan et suyunu azar azar eklerken karıştır.|Kıvamı akıcı ve eşit olsun.
+Kısık ateşte pişir|Kaynamaya başlayınca ateşi azalt. Dibi tutmaması için sık sık karıştırarak pişir.|Kaşığın arkasında ince bir iz kalmalı.|18
+129664|borek|Fırında peynirli börek|Hamur işi|6|35|750|4:Feta:320 Filo:400 Butter:75|Kat kat ince yufkayla hazırlanan küçük peynirli börekler.
+Yufkaları hazırla|Fırını 175 °C’ye ısıt. İnce yufkaları şeritlere kes, çalışmadıklarını nemli bezle ört. Peyniri ufala.|Yufkalar yırtılmadan bükülsün.
+Doldur ve katla|Şeride eritilmiş tereyağı sür. Bir ucuna peynir koy. Köşeden başlayarak karşılıklı kenarlara doğru üçgen biçiminde katla.|Açık ucu hafifçe ıslatıp yapıştır.
+Fırında kızart|Tepsiye diz, kalan yağı üstlerine sür. Üstü kızarıp iç katlar pişene kadar fırınla.|Katlar altın sarısı olsun.|15
+129719|muhallebi|Gül sulu muhallebi|Tatlı|10|180|2110|RiceFlour:120 Starch:32 Water:240 Milk:1680 Sugar:150 Rose:60 Pistachio:65|Pirinç unu, gül suyu ve Antep fıstığıyla sütlü tatlı.
+Sütü ısıt|Sütü şekerle kısık ateşte ısıt. Pirinç unu ve nişastayı ayrı kapta soğuk suyla aç.|Karışımda kuru parça kalmasın.
+Koyulaştır|Süt hafif kaynamaya başlayınca nişastalı karışımı çırparak ekle. Kısık ateşte sık karıştırarak pişir.|Muhallebi kaşığın arkasını kaplamalı.|35
+Soğut ve süsle|Ocaktan alınca gül suyunu karıştır. Kaselere aktar. Buzdolabında soğutup kıyılmış fıstıkla servis et.|Tatlı soğuyunca kıvamını korusun.|120
+160755|kek|Havuçlu tarçınlı kek|Tatlı|10|90|1000|Icing:100 CreamCheese:50 Butter:25 4:Flour:225 Carrot:225 Butter:150 BrownSugar:250 Cinnamon:5 Lemon:15 Baking:6 Egg:50|Havuçlu kekin üzerinde ince bir krem peynir katı.
+Hamuru karıştır|Tereyağının yedide birini üstü için ayır. Kalanını eritip esmer şekerle karıştır. Ilınınca çırpılmış yumurtayı, limon suyunu ve rendelenmiş havucu kat.|Havuç telleri eşit dağılsın.
+Fırına ver|Un, tarçın ve kabartma tozunu ekleyip karıştır. Yağlı kâğıt serili kalıpta 180 °C fırında pişir.|Ortaya batırılan kürdana çiğ hamur bulaşmasın.|50
+Üstünü kapla|Krem peynir, pudra şekeri ve ayırdığın yumuşak tereyağını çırp. Tamamen soğuyan keke sür.|Krema akmadan yüzeyde kalmalı.
+166114|yunan|Yunan köy salatası|Salata|4|15|950|Tomato:350 Cucumber:220 RedOnion:80 Bell:100 Olive:70 Oil:30 Lemon:20 Salt:2 Feta:150 Thyme:2|İri sebze dilimleri, beyaz peynir, zeytin ve kekik.
+Sebzeleri kes|Yıkanmış domatesi iri doğra, salatalığı halka kes. Soğanı yarım ay, biberi küçük parçalar halinde hazırla.|Sebzeler diri kalsın.
+Harmanla|Sebzeleri zeytinle bir kapta topla. Limon, yağ ve tuzu ekleyip hafifçe karıştır.|Domatesler ezilmesin.
+Peyniri ekle|Üste kalın bir dilim beyaz peynir koy. Birkaç damla yağ ve kekikle bitir.|Peynir dilimi bütün kalsın.
+173965|saksuka|Biberli shakshuka|Kahvaltı|3|30|1050|Oil:80 Paprika:7 Garlic:18 Bell:180 Chili:10 Tomato:720 Black:2 Salt:3 Egg:300|Yoğun domates sosunda pişen bütün yumurtalar.
+Biberleri sotele|Geniş tavada yağı ısıt. Tatlı toz biberi, ince kıyılmış sarımsağı ve doğranmış biberleri ekle. Ateşi kısıp sotele.|Biberler yumuşamaya başlasın.|10
+Sosu pişir|Küp doğranmış domatesleri kat. Tuz ve karabiberle tatlandırıp suyunu hafif çekene kadar pişir.|Kaşıkla açılan boşluk kapanmasın.|8
+Yumurtaları ekle|Sosta yumurta sayısı kadar çukur aç. Yumurtaları tek tek kır. Kapak kapalı, kısık ateşte akı ve sarısı tamamen katılaşana kadar pişir.|Aklar opak, sarılar sıkı olsun.|8
+403553|pure|Tereyağlı patates püresi|Yan yemek|4|30|1100|Potato:1000 Butter:60 Milk:60 Salt:5 Black:1 +Water:1500|Sıcak patates, tereyağı ve sütle ipeksi bir püre.
+Patatesi kes|Patatesleri soyup iki üç santimlik eşit parçalar halinde kes. Tencereye alıp suyu ekle.|Parçalar benzer boyda olsun.
+Haşla ve süz|Suyun içine bir miktar tuz ekle. Kaynadıktan sonra yumuşayana kadar pişir ve iyice süz.|Çatal kolayca içine girmeli.|18
+Sıcakken ez|Tereyağı ve sütle birlikte ezici kullanarak püre yap. Kalan tuz ve karabiberle tatlandır.|Püre kaşıkla kolayca şekil alsın.
+128463|tzatziki|Dereotlu tzatziki|Meze|4|75|570|Yogurt:350 Garlic:12 Dill:5 Oil:28 Lemon:30 Cucumber:200 Salt:2|Sarımsaklı yoğurt ve salatalıkla koyu kıvamlı meze.
+Salatalığı süzdür|Salatalıkları küçük doğra. Bir tutam tuz ekleyip süzgeçte beklet. Koyu kıvamlı yoğurt kullan.|Salatalığın fazla suyu ayrılsın.|10
+Yoğurdu dinlendir|Yoğurdu ezilmiş sarımsak, zeytinyağı ve limon suyuyla karıştır. Üzerini örtüp buzdolabına al.|Sarımsak kokusu yoğurda geçsin.|60
+Servise hazırla|Süzülen salatalık ve kıyılmış dereotunu yoğurda karıştır. Kalan tuzu tadına göre kat.|Sos kaşıktan yavaş düşsün.

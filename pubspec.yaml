@@ -1,0 +1,42 @@
+name: tarif_kutusu_flutter
+description: TarifKutusu Android uygulamasının bağımsız Flutter sürümü.
+publish_to: none
+version: 1.4.0+5
+environment:
+  sdk: ^3.14.3
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  flutter:
+    sdk: flutter
+  cupertino_ui: ^1.1.8
+  cupertino_icons: ^1.0.9
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.3
+  flutter_svg: ^2.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/manrope_400.ttf
+        - asset: assets/fonts/manrope_600.ttf
+          weight: 600
+        - asset: assets/fonts/manrope_700.ttf
+          weight: 700
+    - family: Newsreader
+      fonts:
+        - asset: assets/fonts/newsreader_500.ttf
+          weight: 500
+        - asset: assets/fonts/newsreader_italic.ttf
+          weight: 500
+          style: italic

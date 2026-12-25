@@ -1,0 +1,3617 @@
+{
+  "musakka": [
+    {
+      "photo": "process_musakka_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Patlıcanın dilim kalınlığı",
+      "photoCredit": {
+        "title": "Sliced eggplant.JPG",
+        "artist": "gran",
+        "license": "CC BY 3.0",
+        "link": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_eggplant.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sliced_eggplant.JPG/960px-Sliced_eggplant.JPG",
+        "sha256": "e1b6d3f59da3ac288483f2de5d7406c801e62e9595dd0d13b746afca20f1b7b0"
+      },
+      "more": [
+        {
+          "photo": "process_musakka_detail1",
+          "caption": "Kızarmış kenarlar",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Liat Portal for Foodie Disorder - Fried Eggplant Slices.jpg",
+            "artist": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fried_Eggplant_Slices.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Liat_Portal_for_Foodie_Disorder_-_Fried_Eggplant_Slices.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Fried_Eggplant_Slices.jpg",
+            "sha256": "d52aa896bb6e1959765a250702adbb6e401a2eb315337f22d51413fb2abb70b2"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_musakka_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Kıymanın kavrulması",
+      "photoCredit": {
+        "title": "Cooked Argentine ground beef with onions and spices for taco filling.jpg",
+        "artist": "Horacio Cambeiro",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooked_Argentine_ground_beef_with_onions_and_spices_for_taco_filling.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cooked_Argentine_ground_beef_with_onions_and_spices_for_taco_filling.jpg/960px-Cooked_Argentine_ground_beef_with_onions_and_spices_for_taco_filling.jpg",
+        "sha256": "440eb7a8bfac989082a8b273db1df07aab928357fc0c2f7d410ceb7b5c2574f5"
+      },
+      "more": [
+        {
+          "photo": "process_nohut_1",
+          "caption": "Domatesin sosa dönüşmesi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Frying onion and tomatoes.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion_and_tomatoes.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Frying_onion_and_tomatoes.JPG/960px-Frying_onion_and_tomatoes.JPG",
+            "sha256": "176535e017a3ce9a95018f5804ecceeb3eb486b1b9aff2cfcc169cf50d19ee98"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_musakka_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Tepside pişen patlıcan",
+      "photoCredit": {
+        "title": "Patlıcan dish.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Patl%C4%B1can_dish.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Patl%C4%B1can_dish.jpg/960px-Patl%C4%B1can_dish.jpg",
+        "sha256": "f103e4f7d8f9abd85576bc3e628c4e4d432edc4cffa91dd7df09f709d955810f"
+      },
+      "more": [
+        {
+          "photo": "process_musakka_detail3",
+          "caption": "Katların servisteki görünümü",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Patatesli patlıcan oturtma.jpg",
+            "artist": "E4024",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patatesli_patl%C4%B1can_oturtma.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Patatesli_patl%C4%B1can_oturtma.jpg/960px-Patatesli_patl%C4%B1can_oturtma.jpg",
+            "sha256": "1c7c77f0913babbb76fe9883b59eea80b73e7ab86467ccb00ce10e0ed8b9613c"
+          }
+        }
+      ]
+    }
+  ],
+  "karniyarik": [
+    {
+      "photo": "process_karniyarik_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Fırında yumuşayan patlıcanlar",
+      "photoCredit": {
+        "title": "Roasting eggplants (4283528214).jpg",
+        "artist": "Karen and Brad Emerson",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roasting_eggplants_(4283528214).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Roasting_eggplants_%284283528214%29.jpg/960px-Roasting_eggplants_%284283528214%29.jpg",
+        "sha256": "adf6244533d30dfd02db8702a4e1a4edc9ee5850df315a3dd6d337e4c097b48e"
+      },
+      "more": [
+        {
+          "photo": "process_karniyarik_detail1",
+          "caption": "Açılmış patlıcanın içi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Liat Portal for Foodie Disorder - Roasted Eggplant Halves (Base Preparation).jpg",
+            "artist": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_(Base_Preparation).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_%28Base_Preparation%29.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_%28Base_Preparation%29.jpg",
+            "sha256": "5fa6c94f284a5ebba4320a0613ad4fc4506d6859f6d748fdcff2678aa3d9ae8d"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_karniyarik_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Kavrulmuş kıyma",
+      "photoCredit": {
+        "title": "Ground Beef.jpg",
+        "artist": "Julia033",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ground_Beef.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ground_Beef.jpg/960px-Ground_Beef.jpg",
+        "sha256": "c9534c7594caa40aba3dbf1b26a749bb9b190554f41e9537d16d88f52da19381"
+      },
+      "more": [
+        {
+          "photo": "process_nohut_1",
+          "caption": "Soğan ve domatesin kıvamı",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Frying onion and tomatoes.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion_and_tomatoes.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Frying_onion_and_tomatoes.JPG/960px-Frying_onion_and_tomatoes.JPG",
+            "sha256": "176535e017a3ce9a95018f5804ecceeb3eb486b1b9aff2cfcc169cf50d19ee98"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_karniyarik_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Harcın yerleşimi",
+      "photoCredit": {
+        "title": "A Turkish dish Karnıyarık 11.10.2026.jpg",
+        "artist": "Wiki leylek",
+        "license": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Turkish_dish_Karn%C4%B1yar%C4%B1k_11.10.2026.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_Turkish_dish_Karn%C4%B1yar%C4%B1k_11.10.2026.jpg/960px-A_Turkish_dish_Karn%C4%B1yar%C4%B1k_11.10.2026.jpg",
+        "sha256": "1fcfc1d99cb0b7f8e0fdd835f39f39915ab7b9050d03bc7b6af3a0f8681f97f2"
+      },
+      "more": [
+        {
+          "photo": "process_karniyarik_detail3",
+          "caption": "Tepside yan yana diziliş",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Karnıyarık.JPG",
+            "artist": "Maderibeyza",
+            "license": "CC BY-SA 3.0",
+            "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Karn%C4%B1yar%C4%B1k.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Karn%C4%B1yar%C4%B1k.JPG/960px-Karn%C4%B1yar%C4%B1k.JPG",
+            "sha256": "6d0e7f7468371f36a3a2c657b631cb6c0786b5b1e3a462edf898b20389a20cc7"
+          }
+        }
+      ]
+    }
+  ],
+  "mercimek": [
+    {
+      "photo": "process_mercimek_1",
+      "photoKind": "Malzeme",
+      "caption": "Kırmızı mercimek",
+      "photoCredit": {
+        "title": "Split Red Lentil.jpg",
+        "artist": "Sanjay Acharya",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Split_Red_Lentil.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Split_Red_Lentil.jpg/960px-Split_Red_Lentil.jpg",
+        "sha256": "21d39c6660c2d902f12cb4bc90f30240d957e09cf815d6a3bb51367e0aacc3a4"
+      },
+      "more": [
+        {
+          "photo": "process_domates_1",
+          "caption": "Soğanın saydamlaşması",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Frying onion.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Frying_onion.JPG/960px-Frying_onion.JPG",
+            "sha256": "d2661334649626b0cc96139f7bd283bb19ca7b714cdc72254e461895aac7441a"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_mercimek_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Tencerede kaynayan mercimek",
+      "photoCredit": {
+        "title": "Boiling red lentils.jpg",
+        "artist": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boiling_red_lentils.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Boiling_red_lentils.jpg/960px-Boiling_red_lentils.jpg",
+        "sha256": "db11edeb27610ffa0370edafb35bb0ae16ceb63809e51ffba5842c4a83cf338b"
+      }
+    },
+    {
+      "photo": "process_mercimek_3",
+      "photoKind": "Doku örneği",
+      "caption": "Pürüzsüz çorba",
+      "photoCredit": {
+        "title": "Mercimek or Turkish lentil soup.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercimek_or_Turkish_lentil_soup.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mercimek_or_Turkish_lentil_soup.jpg/960px-Mercimek_or_Turkish_lentil_soup.jpg",
+        "sha256": "c3e0cfe632efa2c72e02283b4a7a09b75bac0861ce2fe14aca1aebdd3c42698a"
+      },
+      "more": [
+        {
+          "photo": "process_mercimek_detail2",
+          "caption": "Kaşıkla alınabilen çorba",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Mercimek çorbası in Ankara.jpg",
+            "artist": "E4024",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mercimek_%C3%A7orbas%C4%B1_in_Ankara.jpg/960px-Mercimek_%C3%A7orbas%C4%B1_in_Ankara.jpg",
+            "sha256": "e4fba23c63a31c53cb61f4d0c66f65b6486017393ce4bf8d42def318a8dba82e"
+          }
+        }
+      ]
+    }
+  ],
+  "nohut": [
+    {
+      "photo": "process_nohut_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Soğan ve domatesin kavrulması",
+      "photoCredit": {
+        "title": "Frying onion and tomatoes.JPG",
+        "artist": "Dnor",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frying_onion_and_tomatoes.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Frying_onion_and_tomatoes.JPG/960px-Frying_onion_and_tomatoes.JPG",
+        "sha256": "176535e017a3ce9a95018f5804ecceeb3eb486b1b9aff2cfcc169cf50d19ee98"
+      }
+    },
+    {
+      "photo": "process_nohut_2",
+      "photoKind": "Malzeme",
+      "caption": "Ayıklanmış ıspanak",
+      "photoCredit": {
+        "title": "Spinach Plant Nourishment Meal Fresh Healthy Bio.jpg",
+        "artist": "ThiloBecker",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Spinach_Plant_Nourishment_Meal_Fresh_Healthy_Bio.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Spinach_Plant_Nourishment_Meal_Fresh_Healthy_Bio.jpg/960px-Spinach_Plant_Nourishment_Meal_Fresh_Healthy_Bio.jpg",
+        "sha256": "29af5967595cdb0050fe8cbbb33770f54e98e556712c71b7435ecbb3cafa312d"
+      },
+      "more": [
+        {
+          "photo": "process_pilav_2",
+          "caption": "Nohut taneleri",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Ordinary chickpeas in a ceramic bowl.jpg",
+            "artist": "AlixSaz",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg/960px-Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+            "sha256": "24e38dd35f2ea6db09ac4a7ac0bb3a007c6ebd1f505ffa78ed1e1ebbebc7835e"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_nohut_3",
+      "photoKind": "Doku örneği",
+      "caption": "Sönen ıspanak ve nohut",
+      "photoCredit": {
+        "title": "Garbanzos y espinacas.jpg",
+        "artist": "Xemenendura",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garbanzos_y_espinacas.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Garbanzos_y_espinacas.jpg/960px-Garbanzos_y_espinacas.jpg",
+        "sha256": "22ec85791a7893d622785b49200a16c654d4da1c41f4674d7b83970e6232a373"
+      }
+    }
+  ],
+  "bulgur": [
+    {
+      "photo": "process_bulgur_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Soğan ve biber soteleme",
+      "photoCredit": {
+        "title": "Sautee onions and peppers.jpg",
+        "artist": "Rootology",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sautee_onions_and_peppers.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sautee_onions_and_peppers.jpg/960px-Sautee_onions_and_peppers.jpg",
+        "sha256": "01680dde2e5638dc62ad0770e2cc2b376b0de5e5e2394017e81a81d531e3c430"
+      },
+      "more": [
+        {
+          "photo": "process_nohut_1",
+          "caption": "Domatesi kavurma",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Frying onion and tomatoes.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion_and_tomatoes.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Frying_onion_and_tomatoes.JPG/960px-Frying_onion_and_tomatoes.JPG",
+            "sha256": "176535e017a3ce9a95018f5804ecceeb3eb486b1b9aff2cfcc169cf50d19ee98"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_bulgur_2",
+      "photoKind": "Malzeme",
+      "caption": "Pilavlık bulgur",
+      "photoCredit": {
+        "title": "Bulgur.JPG",
+        "artist": "Maduixa at Serbian Wikipedia",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bulgur.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bulgur.JPG/960px-Bulgur.JPG",
+        "sha256": "d94acda73f4dee7563378e8609c6832a3889541923bd50a4ac269cc5b7dbd86b"
+      }
+    },
+    {
+      "photo": "process_bulgur_3",
+      "photoKind": "Doku örneği",
+      "caption": "Tane tane pilav",
+      "photoCredit": {
+        "title": "Bulgur on plate.jpg",
+        "artist": "Eylem Başak Ekinci from ankara/nicosia, turkey/kktc",
+        "license": "CC BY-SA 2.0",
+        "link": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bulgur_on_plate.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bulgur_on_plate.jpg",
+        "sha256": "d4033d2b30a059085710c2eddbd67fec6b235ddeb53fbf817b9d3f071ba08c53"
+      }
+    }
+  ],
+  "sebze": [
+    {
+      "photo": "process_musakka_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Patlıcanı dilimleme",
+      "photoCredit": {
+        "title": "Sliced eggplant.JPG",
+        "artist": "gran",
+        "license": "CC BY 3.0",
+        "link": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_eggplant.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sliced_eggplant.JPG/960px-Sliced_eggplant.JPG",
+        "sha256": "e1b6d3f59da3ac288483f2de5d7406c801e62e9595dd0d13b746afca20f1b7b0"
+      },
+      "more": [
+        {
+          "photo": "process_sebze_detail1",
+          "caption": "Domatesin kesiti",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Tomatoes plain and sliced.jpg",
+            "artist": "© 2005 User:FoeNyx",
+            "license": "CC BY-SA 3.0",
+            "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Tomatoes_plain_and_sliced.jpg",
+            "download": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tomatoes_plain_and_sliced.jpg",
+            "sha256": "929e0af4cdd808d468325102226c619ad66e87696a0b63cc7e4bf455a2274831"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_karniyarik_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Tepside patlıcan",
+      "photoCredit": {
+        "title": "Roasting eggplants (4283528214).jpg",
+        "artist": "Karen and Brad Emerson",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roasting_eggplants_(4283528214).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Roasting_eggplants_%284283528214%29.jpg/960px-Roasting_eggplants_%284283528214%29.jpg",
+        "sha256": "adf6244533d30dfd02db8702a4e1a4edc9ee5850df315a3dd6d337e4c097b48e"
+      },
+      "more": [
+        {
+          "photo": "process_karniyarik_detail1",
+          "caption": "Yumuşayan patlıcan",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Liat Portal for Foodie Disorder - Roasted Eggplant Halves (Base Preparation).jpg",
+            "artist": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_(Base_Preparation).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_%28Base_Preparation%29.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Roasted_Eggplant_Halves_%28Base_Preparation%29.jpg",
+            "sha256": "5fa6c94f284a5ebba4320a0613ad4fc4506d6859f6d748fdcff2678aa3d9ae8d"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_sebze_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Fırında kızaran yüzey",
+      "photoCredit": {
+        "title": "İmambayıldı.jpg",
+        "artist": "Satirdan kahraman",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%B0mambay%C4%B1ld%C4%B1.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%C4%B0mambay%C4%B1ld%C4%B1.jpg/960px-%C4%B0mambay%C4%B1ld%C4%B1.jpg",
+        "sha256": "c0a495540c1695137ca4c6d723831af1b4dd954bcc0a055f93485259aa6ee0ca"
+      }
+    }
+  ],
+  "menemen": [
+    {
+      "photo": "process_menemen_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Biberlerin doğranması",
+      "photoCredit": {
+        "title": "Chopped Green Bell Pepper.jpg",
+        "artist": "Alabama Extension",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_Green_Bell_Pepper.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chopped_Green_Bell_Pepper.jpg/960px-Chopped_Green_Bell_Pepper.jpg",
+        "sha256": "c5e387ae6e368e01eb1fcab29f454df3994a9c558a4a72aece23bc263506a78d"
+      }
+    },
+    {
+      "photo": "process_menemen_2",
+      "photoKind": "Doku örneği",
+      "caption": "Suyunu çeken domates",
+      "photoCredit": {
+        "title": "Shakshuka sauce cooking.jpg",
+        "artist": "Joe Mahoney",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_sauce_cooking.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shakshuka_sauce_cooking.jpg/960px-Shakshuka_sauce_cooking.jpg",
+        "sha256": "e7b9a9c06253cd2a6f0dc5b86623d53d225dcc80aee9372547eade3cd8b1b3e3"
+      }
+    },
+    {
+      "photo": "process_ekmek_1",
+      "caption": "Yumurtaları çırpma",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Whisking (5441567215).jpg",
+        "artist": "Jeremy Keith from Brighton & Hove, United Kingdom",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Whisking_(5441567215).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Whisking_%285441567215%29.jpg/960px-Whisking_%285441567215%29.jpg",
+        "sha256": "c0b29503e2dad552085f7e60e2e1ccafd503373a3386f0de4870dad2e3cb9e3a"
+      },
+      "more": [
+        {
+          "photo": "process_menemen_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Tavada pişen yumurta",
+          "photoCredit": {
+            "title": "Menemen in a sahan.jpg",
+            "artist": "E4024",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Menemen_in_a_sahan.jpg/960px-Menemen_in_a_sahan.jpg",
+            "sha256": "aa53849e815439674ebe7db731151df1e238796c41fa2bcc497e8c9313cec458"
+          }
+        }
+      ]
+    }
+  ],
+  "pankek": [
+    {
+      "photo": "process_kase_1",
+      "caption": "Yulaf ezmesi",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Rolled oats in bowl 2.jpg",
+        "artist": "Bodhi Peace",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rolled_oats_in_bowl_2.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rolled_oats_in_bowl_2.jpg/960px-Rolled_oats_in_bowl_2.jpg",
+        "sha256": "8dabacefb216ccbbdb930adaf544021b8f02054baa97054e773cd397b2faea4f"
+      },
+      "more": [
+        {
+          "photo": "process_pankek_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Muz ezmesi",
+          "photoCredit": {
+            "title": "Mashed banana in a bowl (15279725312).jpg",
+            "artist": "Personal Creations",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mashed_banana_in_a_bowl_(15279725312).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mashed_banana_in_a_bowl_%2815279725312%29.jpg/960px-Mashed_banana_in_a_bowl_%2815279725312%29.jpg",
+            "sha256": "ff8a35c4b02b3cc69934b6ccc00344112af640c0ff62d814dc91ca61dbcd299b"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_pankek_2",
+      "photoKind": "Doku örneği",
+      "caption": "Akışkan pankek harcı",
+      "photoCredit": {
+        "title": "Batter for pancakes.jpg",
+        "artist": "Drywontonmee at English Wikipedia",
+        "license": "CC BY 2.5",
+        "link": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Batter_for_pancakes.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Batter_for_pancakes.jpg/960px-Batter_for_pancakes.jpg",
+        "sha256": "67ee6063640beef5c53ff1e57780adca96e22a482c30697575aebfe52b0627d3"
+      }
+    },
+    {
+      "photo": "process_pankek_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Tavada kabaran pankek",
+      "photoCredit": {
+        "title": "Pancake on pan.jpg",
+        "artist": "Shisma",
+        "license": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pancake_on_pan.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Pancake_on_pan.jpg/960px-Pancake_on_pan.jpg",
+        "sha256": "93736e1951ec767de784a049604c6b9b28aafb8aae821aad769b31d7d79858f5"
+      },
+      "more": [
+        {
+          "photo": "process_pankek_detail2",
+          "caption": "Çevrilmiş pankekin rengi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Vegan Banana Walnut Pancakes (4107494686).jpg",
+            "artist": "Veganbaking.net from USA",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Vegan_Banana_Walnut_Pancakes_(4107494686).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Vegan_Banana_Walnut_Pancakes_%284107494686%29.jpg/960px-Vegan_Banana_Walnut_Pancakes_%284107494686%29.jpg",
+            "sha256": "d3ad21d0070ab8e8d6de5d8528d15e98600da5d5f7f2358a429c7772f17dbf81"
+          }
+        }
+      ]
+    }
+  ],
+  "kase": [
+    {
+      "photo": "process_kase_1",
+      "photoKind": "Malzeme",
+      "caption": "Yulaf ezmesi",
+      "photoCredit": {
+        "title": "Rolled oats in bowl 2.jpg",
+        "artist": "Bodhi Peace",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rolled_oats_in_bowl_2.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rolled_oats_in_bowl_2.jpg/960px-Rolled_oats_in_bowl_2.jpg",
+        "sha256": "8dabacefb216ccbbdb930adaf544021b8f02054baa97054e773cd397b2faea4f"
+      }
+    },
+    {
+      "photo": "process_kase_detail1",
+      "caption": "Çileğin boyuna kesiti",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Garden strawberry (Fragaria × ananassa) halved.jpg",
+        "artist": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_halved.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_halved.jpg/960px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_halved.jpg",
+        "sha256": "ec5de0b9b6b9a9fa0ba967c011c4f4ed66a24367c8cd45c6ad8d310406583e82"
+      },
+      "more": [
+        {
+          "photo": "process_kase_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Çileklerin dilimlenmesi",
+          "photoCredit": {
+            "title": "Sliced strawberries in a salad bowl - 2022-06-02 - 03.jpg",
+            "artist": "Mathieu Kappler",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sliced_strawberries_in_a_salad_bowl_-_2022-06-02_-_03.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sliced_strawberries_in_a_salad_bowl_-_2022-06-02_-_03.jpg/960px-Sliced_strawberries_in_a_salad_bowl_-_2022-06-02_-_03.jpg",
+            "sha256": "bfab3b97447509c0ab804579c1fddc0ec0d3a0873bb5de2b2e2850d138506497"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_kase_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Meyvelerin yerleşimi",
+      "photoCredit": {
+        "title": "Steel Cut Oats and Strawberries (4788514232).jpg",
+        "artist": "Vegan Feast Catering",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Steel_Cut_Oats_and_Strawberries_(4788514232).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Steel_Cut_Oats_and_Strawberries_%284788514232%29.jpg/960px-Steel_Cut_Oats_and_Strawberries_%284788514232%29.jpg",
+        "sha256": "57709afce9180579d5a9f56678d753bd39d0573be8fac0bf30c1039f02eb39f3"
+      }
+    }
+  ],
+  "coban": [
+    {
+      "photo": "process_coban_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Salatalığı doğrama",
+      "photoCredit": {
+        "title": "Diced Cucumbers and other Ingredients.jpg",
+        "artist": "Alabama Extension",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Diced_Cucumbers_and_other_Ingredients.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Diced_Cucumbers_and_other_Ingredients.jpg/960px-Diced_Cucumbers_and_other_Ingredients.jpg",
+        "sha256": "a9ca2789af3cb917545d00434d94ff99ddaaaf4ff131ce0ef8f9c333c615bc83"
+      },
+      "more": [
+        {
+          "photo": "process_menemen_1",
+          "caption": "Kesilmiş biberler",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped Green Bell Pepper.jpg",
+            "artist": "Alabama Extension",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_Green_Bell_Pepper.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chopped_Green_Bell_Pepper.jpg/960px-Chopped_Green_Bell_Pepper.jpg",
+            "sha256": "c5e387ae6e368e01eb1fcab29f454df3994a9c558a4a72aece23bc263506a78d"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_coban_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Yarım ay soğan",
+      "photoCredit": {
+        "title": "Chopped onions on a cutting board with knife.jpg",
+        "artist": "HungryHuy",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_onions_on_a_cutting_board_with_knife.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chopped_onions_on_a_cutting_board_with_knife.jpg/960px-Chopped_onions_on_a_cutting_board_with_knife.jpg",
+        "sha256": "588df3794af5b20925753c8f082309af82c597c725203cad66bc3b36a2e1ce70"
+      }
+    },
+    {
+      "photo": "process_coban_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Sosu çırpma",
+      "photoCredit": {
+        "title": "Making vinaigrette.jpg",
+        "artist": "jeffreyw",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Making_vinaigrette.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Making_vinaigrette.jpg/960px-Making_vinaigrette.jpg",
+        "sha256": "1bca3689222d0debb7b543442dc328fe3be907ad128c5b5f7ee11ee614279a2f"
+      },
+      "more": [
+        {
+          "photo": "process_yunan_1",
+          "caption": "Soslanmış sebzelerin parlaklığı",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Sliced Tomatoes, Pepper, Onion and Vegetables.jpg",
+            "artist": "James Moore200",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sliced_Tomatoes,_Pepper,_Onion_and_Vegetables.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sliced_Tomatoes%2C_Pepper%2C_Onion_and_Vegetables.jpg/960px-Sliced_Tomatoes%2C_Pepper%2C_Onion_and_Vegetables.jpg",
+            "sha256": "57dfb85fcf066ab81a9c1482c0f2bef93557de93dc455062d5ed0c1f5845488b"
+          }
+        }
+      ]
+    }
+  ],
+  "humus": [
+    {
+      "photo": "process_limonata_1",
+      "caption": "Limon sıkma",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Juicing the lemons (6027988479).jpg",
+        "artist": "Leslie Seaton from Seattle, WA, USA",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Juicing_the_lemons_(6027988479).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Juicing_the_lemons_%286027988479%29.jpg/960px-Juicing_the_lemons_%286027988479%29.jpg",
+        "sha256": "315b5763366c906badbdc447b49cc072a17f8cbbd84b8c4fa03dc0dbe2f7e7b4"
+      },
+      "more": [
+        {
+          "photo": "process_humus_1",
+          "photoKind": "Doku örneği",
+          "caption": "Tahinin kıvamı",
+          "photoCredit": {
+            "title": "Tahini with oil.JPG",
+            "artist": "Miansari66",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Tahini_with_oil.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tahini_with_oil.JPG/960px-Tahini_with_oil.JPG",
+            "sha256": "7d47a979d1adb7dd1d4aa21834a894d3a1a85178f18c2946de4131fcee79cfda"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_pilav_2",
+      "caption": "Nohut taneleri",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Ordinary chickpeas in a ceramic bowl.jpg",
+        "artist": "AlixSaz",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg/960px-Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "sha256": "24e38dd35f2ea6db09ac4a7ac0bb3a007c6ebd1f505ffa78ed1e1ebbebc7835e"
+      },
+      "more": [
+        {
+          "photo": "process_humus_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Nohudun blendera alınması",
+          "photoCredit": {
+            "title": "Blender pitcher with hummus and chopped beets (16380437891).jpg",
+            "artist": "Personal Creations",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Blender_pitcher_with_hummus_and_chopped_beets_(16380437891).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Blender_pitcher_with_hummus_and_chopped_beets_%2816380437891%29.jpg/960px-Blender_pitcher_with_hummus_and_chopped_beets_%2816380437891%29.jpg",
+            "sha256": "662a1a48a65451d7e7fbd6b21477826db070c527ef0897b593f937808b0149d5"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_humus_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Humusun tabağa yayılması",
+      "photoCredit": {
+        "title": "Hummus with Olive Oil.jpg",
+        "artist": "TechnoKittyCat",
+        "license": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hummus_with_Olive_Oil.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hummus_with_Olive_Oil.jpg/960px-Hummus_with_Olive_Oil.jpg",
+        "sha256": "a7f897f07979d160b4e5537e791f356833d60ecd3f5b868378bf85dbf858bcdf"
+      }
+    }
+  ],
+  "cacik": [
+    {
+      "photo": "process_cacik_1",
+      "photoKind": "Malzeme",
+      "caption": "Yoğurt",
+      "photoCredit": {
+        "title": "Yoghurt in bowl 011715.jpg",
+        "artist": "Susan Slater",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yoghurt_in_bowl_011715.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yoghurt_in_bowl_011715.jpg/960px-Yoghurt_in_bowl_011715.jpg",
+        "sha256": "aa5fc177691856f798f03535e2d80d433b3bf304ec4ca60d069fd4934e3798e2"
+      }
+    },
+    {
+      "photo": "process_coban_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Küp salatalık",
+      "photoCredit": {
+        "title": "Diced Cucumbers and other Ingredients.jpg",
+        "artist": "Alabama Extension",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Diced_Cucumbers_and_other_Ingredients.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Diced_Cucumbers_and_other_Ingredients.jpg/960px-Diced_Cucumbers_and_other_Ingredients.jpg",
+        "sha256": "a9ca2789af3cb917545d00434d94ff99ddaaaf4ff131ce0ef8f9c333c615bc83"
+      },
+      "more": [
+        {
+          "photo": "process_cacik_detail1",
+          "caption": "Küçük salatalık parçaları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped Cucumber.jpg",
+            "artist": "Alabama Extension",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_Cucumber.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chopped_Cucumber.jpg/960px-Chopped_Cucumber.jpg",
+            "sha256": "e695f2bf18598f68a3a55ea694780071b056703cdf7b0a02824106513a5e6427"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_cacik_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Nane ile sunum",
+      "photoCredit": {
+        "title": "Cacik-1.jpg",
+        "artist": "Rainer Zenz",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cacik-1.jpg/960px-Cacik-1.jpg",
+        "sha256": "2e8a032f655e960dadb8dc33de947a8a44d8a9311751f6ad1e6286abd6cf37b1"
+      }
+    }
+  ],
+  "domates": [
+    {
+      "photo": "process_domates_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Soğanı kavurma",
+      "photoCredit": {
+        "title": "Frying onion.JPG",
+        "artist": "Dnor",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Frying_onion.JPG/960px-Frying_onion.JPG",
+        "sha256": "d2661334649626b0cc96139f7bd283bb19ca7b714cdc72254e461895aac7441a"
+      },
+      "more": [
+        {
+          "photo": "process_pure_1",
+          "caption": "Patates parçaları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "20 Baby potatoes - young potatoes cleaned and cut before cooking - British cuisine.jpg",
+            "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+            "license": "CC BY 3.0",
+            "link": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg/960px-20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "sha256": "3fce3a719163f80e957fb46f3925c711f68b3d127cead4c453ccb5ce000b1564"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_domates_detail2",
+      "caption": "Domates kaynamaya başlarken",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Tomato sauce 2021 P01.jpg",
+        "artist": "Fallaner",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomato_sauce_2021_P01.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tomato_sauce_2021_P01.jpg/960px-Tomato_sauce_2021_P01.jpg",
+        "sha256": "08581a3c5255dd3a743c87a280c5ae05d568f633fe8e7887e43c49e455b297ae"
+      },
+      "more": [
+        {
+          "photo": "process_domates_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Domatesi kaynatma",
+          "photoCredit": {
+            "title": "Tomato sauce 2021 P02.jpg",
+            "artist": "Fallaner",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Tomato_sauce_2021_P02.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tomato_sauce_2021_P02.jpg/960px-Tomato_sauce_2021_P02.jpg",
+            "sha256": "d8dcb1e44630a5108aff74f402b958de55cf00cf54f37ed2ec0a2703e09c08a0"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_domates_3",
+      "photoKind": "Doku örneği",
+      "caption": "Çorbanın dokusu",
+      "photoCredit": {
+        "title": "Tomato Basil Soup.jpg",
+        "artist": "Srujanabotcha",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomato_Basil_Soup.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tomato_Basil_Soup.jpg/960px-Tomato_Basil_Soup.jpg",
+        "sha256": "5cb2c9a4a9418d1c723ebb74a04c3fd4deafe7b1c7f749eb9dab8bd4b5d90a8c"
+      }
+    }
+  ],
+  "havuc": [
+    {
+      "photo": "process_bezelye_1",
+      "caption": "Küçük doğranmış soğan",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Chopped onion.jpg",
+        "artist": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_onion.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chopped_onion.jpg/960px-Chopped_onion.jpg",
+        "sha256": "0023d13f5cd82bdd3bdafaf022545a862e26e075e38f026efdc460a5cda6e715"
+      },
+      "more": [
+        {
+          "photo": "process_domates_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Soğanı kavurma",
+          "photoCredit": {
+            "title": "Frying onion.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Frying_onion.JPG/960px-Frying_onion.JPG",
+            "sha256": "d2661334649626b0cc96139f7bd283bb19ca7b714cdc72254e461895aac7441a"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_havuc_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Havuçların boyutu",
+      "photoCredit": {
+        "title": "Chopped carrot.jpg",
+        "artist": "Amuzujoe",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_carrot.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chopped_carrot.jpg/960px-Chopped_carrot.jpg",
+        "sha256": "e5832990559ec9670f0838c239a6eab993d1dfe8d63f019dc5f7e03c4601cfae"
+      },
+      "more": [
+        {
+          "photo": "process_sebzecorba_1",
+          "caption": "Eşit kalınlıkta havuç",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped carrot 02.jpg",
+            "artist": "Amuzujoe",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_carrot_02.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chopped_carrot_02.jpg/960px-Chopped_carrot_02.jpg",
+            "sha256": "68eeccae10f0d7e520a3cf608cd490cfecb44bbb3288d489d49a2770861b631e"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_havuc_3",
+      "photoKind": "Doku örneği",
+      "caption": "Kaşıktaki kıvam",
+      "photoCredit": {
+        "title": "Carrot soup spoon.jpg",
+        "artist": "jules / stone soup",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carrot_soup_spoon.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Carrot_soup_spoon.jpg/960px-Carrot_soup_spoon.jpg",
+        "sha256": "60a279ef7fa1aadc352a6c9da0fcba554884ad58788cde81b8a16319a0b9da2e"
+      }
+    }
+  ],
+  "bezelye": [
+    {
+      "photo": "process_bezelye_1",
+      "photoKind": "Teknik örneği",
+      "caption": "İnce kıyılmış soğan",
+      "photoCredit": {
+        "title": "Chopped onion.jpg",
+        "artist": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_onion.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chopped_onion.jpg/960px-Chopped_onion.jpg",
+        "sha256": "0023d13f5cd82bdd3bdafaf022545a862e26e075e38f026efdc460a5cda6e715"
+      }
+    },
+    {
+      "photo": "process_bezelye_detail1",
+      "caption": "Bezelye taneleri",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Spicy green peas - 02.JPG",
+        "artist": "Dharmadhyaksha",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spicy_green_peas_-_02.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Spicy_green_peas_-_02.JPG/960px-Spicy_green_peas_-_02.JPG",
+        "sha256": "5ac3a66f388ce7540f006f738d58fef6a80c47886e9bcc60e61b71719ba48249"
+      },
+      "more": [
+        {
+          "photo": "process_bezelye_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Haşlanmış bezelye",
+          "photoCredit": {
+            "title": "Boiled green peas.jpg",
+            "artist": "Nana Pearls",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Boiled_green_peas.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Boiled_green_peas.jpg/960px-Boiled_green_peas.jpg",
+            "sha256": "5b3609dac93019564b3004f382b45e062cd7577e94cacc3edafec7096e471ef3"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_bezelye_3",
+      "photoKind": "Doku örneği",
+      "caption": "Pürüzsüz bezelye",
+      "photoCredit": {
+        "title": "Crema de guisantes - Vegan green pea soup (6691727219).jpg",
+        "artist": "Lablascovegmenu from London",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Crema_de_guisantes_-_Vegan_green_pea_soup_(6691727219).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Crema_de_guisantes_-_Vegan_green_pea_soup_%286691727219%29.jpg/960px-Crema_de_guisantes_-_Vegan_green_pea_soup_%286691727219%29.jpg",
+        "sha256": "96e7da21b96534001b3189a98bf22a183c9e6f89224061b37c5a969c3be8bccb"
+      }
+    }
+  ],
+  "spagetti": [
+    {
+      "photo": "process_mantar_3",
+      "caption": "İnce kıyılmış sarımsak",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Minced garlic at a culinary class in Baozhong Junior High School 2014-11-07.jpg",
+        "artist": "褒忠國中 雲端網",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg/960px-Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "sha256": "f5b4574e82593f6fcd5794cf62733eeca19dcf60b9fabcf8afc65357eb8d5d49"
+      },
+      "more": [
+        {
+          "photo": "process_spagetti_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Tencerede domates sosu",
+          "photoCredit": {
+            "title": "Cooking Tomato Sauce in a pot.jpg",
+            "artist": "Uthman salma",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Cooking_Tomato_Sauce_in_a_pot.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cooking_Tomato_Sauce_in_a_pot.jpg/960px-Cooking_Tomato_Sauce_in_a_pot.jpg",
+            "sha256": "8cb3b72169bf6359e09167a2c430dfb25c8e04976ba6f92d99ddb312f74ef2d4"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_spagetti_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Spagettiyi haşlama",
+      "photoCredit": {
+        "title": "Spaghetti-cooking.jpg",
+        "artist": "Eloquence at English Wikipedia Later versions were uploaded by Chameleon at en.wikipedia.",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Spaghetti-cooking.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Spaghetti-cooking.jpg/960px-Spaghetti-cooking.jpg",
+        "sha256": "9b5e4c7d28e069860cd176179208b7fd2ddadce737e5fd12f5e9df8da22bbdc2"
+      }
+    },
+    {
+      "photo": "process_spagetti_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Sos ve spagetti",
+      "photoCredit": {
+        "title": "Spaghetti al pomodoro 3.jpg",
+        "artist": "10Rosso",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_pomodoro_3.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Spaghetti_al_pomodoro_3.jpg/960px-Spaghetti_al_pomodoro_3.jpg",
+        "sha256": "f132fedf0aeef6b884ba246798d1bf818cded52122faa58fd5a840e22d1b4eb4"
+      },
+      "more": [
+        {
+          "photo": "process_spagetti_detail2",
+          "caption": "Tabakta sos miktarı",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Spaghetti pomodoro, Venice.jpg",
+            "artist": "Gerda Arendt",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_pomodoro,_Venice.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Spaghetti_pomodoro%2C_Venice.jpg/960px-Spaghetti_pomodoro%2C_Venice.jpg",
+            "sha256": "9432ba1e9ed8c3a97c1f455c890ade1c23642ccf7837391f5f5f270546a4eedb"
+          }
+        }
+      ]
+    }
+  ],
+  "pilav": [
+    {
+      "photo": "process_pilav_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Pirinci yıkama",
+      "photoCredit": {
+        "title": "Washing of rice.jpg",
+        "artist": "Daniel Paullll",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Washing_of_rice.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Washing_of_rice.jpg/960px-Washing_of_rice.jpg",
+        "sha256": "0b4e1e90746512acbc5530f3f034ce8bc64275ac2e917172c29381377e7594d9"
+      },
+      "more": []
+    },
+    {
+      "photo": "process_pilav_2",
+      "photoKind": "Malzeme",
+      "caption": "Nohut",
+      "photoCredit": {
+        "title": "Ordinary chickpeas in a ceramic bowl.jpg",
+        "artist": "AlixSaz",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg/960px-Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "sha256": "24e38dd35f2ea6db09ac4a7ac0bb3a007c6ebd1f505ffa78ed1e1ebbebc7835e"
+      },
+      "more": [
+        {
+          "photo": "process_pilav_detail2",
+          "caption": "Suyun kaynama noktası",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Pot of boiling water on the stove.jpg",
+            "artist": "Shixart1985",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pot_of_boiling_water_on_the_stove.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pot_of_boiling_water_on_the_stove.jpg/960px-Pot_of_boiling_water_on_the_stove.jpg",
+            "sha256": "0190b99dcc34ecbd2e87db9a865139ca5aa39ce5dd96018d05c6d19edb951022"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_pilav_3",
+      "photoKind": "Doku örneği",
+      "caption": "Dinlenmiş pirincin dokusu",
+      "photoCredit": {
+        "title": "Basmati rice in pot.jpg",
+        "artist": "Anselm Schüler",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basmati_rice_in_pot.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Basmati_rice_in_pot.jpg/960px-Basmati_rice_in_pot.jpg",
+        "sha256": "be435173ac75d0537ad921ba38f7595467ecd233bb5810d51a34b8227c3726c6"
+      },
+      "more": [
+        {
+          "photo": "process_pilav_detail1",
+          "caption": "Tane tane pirinç",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Cooked white rice.jpg",
+            "artist": "Calgary Reviews from Calgary, Canada",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cooked_white_rice.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Cooked_white_rice.jpg/960px-Cooked_white_rice.jpg",
+            "sha256": "8687d79f0fb27113d63b65b68b308d3698f70f5e5efc86a01598bcc044dab351"
+          }
+        }
+      ]
+    }
+  ],
+  "patates": [
+    {
+      "photo": "process_patates_detail1",
+      "caption": "Benzer boyda patatesler",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Peeled Irish potatoes 02.jpg",
+        "artist": "Ssemmanda will",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peeled_Irish_potatoes_02.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peeled_Irish_potatoes_02.jpg/960px-Peeled_Irish_potatoes_02.jpg",
+        "sha256": "4b7abee10bb79ed6895ecb409a6bc23a2daad144020308e81098b18444488f78"
+      },
+      "more": [
+        {
+          "photo": "process_patates_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Elma dilimi kesim",
+          "photoCredit": {
+            "title": "Crispy golden potato wedges on a baking tray ready for serving at home.jpg",
+            "artist": "Shixart1985",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Crispy_golden_potato_wedges_on_a_baking_tray_ready_for_serving_at_home.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Crispy_golden_potato_wedges_on_a_baking_tray_ready_for_serving_at_home.jpg/960px-Crispy_golden_potato_wedges_on_a_baking_tray_ready_for_serving_at_home.jpg",
+            "sha256": "acbbbaa68a62169e11b716e78c67976e5a522ed74f3a156d5b718dc10e29d809"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_patates_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Baharatlı patatesleri yayma",
+      "photoCredit": {
+        "title": "Roasted potatoes with rosemary and gralic and black pepper.jpg",
+        "artist": "白洛嘉",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roasted_potatoes_with_rosemary_and_gralic_and_black_pepper.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Roasted_potatoes_with_rosemary_and_gralic_and_black_pepper.jpg/960px-Roasted_potatoes_with_rosemary_and_gralic_and_black_pepper.jpg",
+        "sha256": "5402c4d76439dcef41f024b05dfb0b8ddaf7c26a443d72b5547763382d940f41"
+      }
+    },
+    {
+      "photo": "process_patates_3",
+      "photoKind": "Doku örneği",
+      "caption": "Kızarmış kenarlar",
+      "photoCredit": {
+        "title": "Roasted Potato Wedges with Shallots and Rosemary (5706897999).jpg",
+        "artist": "Rooey202",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roasted_Potato_Wedges_with_Shallots_and_Rosemary_(5706897999).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Roasted_Potato_Wedges_with_Shallots_and_Rosemary_%285706897999%29.jpg/960px-Roasted_Potato_Wedges_with_Shallots_and_Rosemary_%285706897999%29.jpg",
+        "sha256": "e958ef8736963b02be0b86cdf6cd2b49a2c332cfdc772c2618b51c44920d3045"
+      }
+    }
+  ],
+  "mucver": [
+    {
+      "photo": "process_mucver_detail1",
+      "caption": "Kabak seçimi",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Cucurbita pepo Summer Squash Yellow and Green Zucchini zucchine.jpg",
+        "artist": "nociveglia from Appennino Emiliano, Italy",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_Summer_Squash_Yellow_and_Green_Zucchini_zucchine.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cucurbita_pepo_Summer_Squash_Yellow_and_Green_Zucchini_zucchine.jpg/960px-Cucurbita_pepo_Summer_Squash_Yellow_and_Green_Zucchini_zucchine.jpg",
+        "sha256": "fdacb4f6a43b197a12906b2da5380131411bc7c0985c0e3fdac9e8c2a0983153"
+      },
+      "more": [
+        {
+          "photo": "process_mucver_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Rendelenmiş kabak",
+          "photoCredit": {
+            "title": "Zanahoria.jpg",
+            "artist": "El Caminito",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Zanahoria.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Zanahoria.jpg/960px-Zanahoria.jpg",
+            "sha256": "3490b8d400bac27dac4278cd4967e1a6fcafb0a54eb405af754fae7b71116ead"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_mucver_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Yeşillikleri kıyma",
+      "photoCredit": {
+        "title": "Fresh green chopped herbs on wooden board.jpg",
+        "artist": "Nikowsk",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fresh_green_chopped_herbs_on_wooden_board.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fresh_green_chopped_herbs_on_wooden_board.jpg/960px-Fresh_green_chopped_herbs_on_wooden_board.jpg",
+        "sha256": "e0d9a794d00d484c7449a5eaa436d6ddb04d868b13448fdad048ac66400bf3a8"
+      },
+      "more": [
+        {
+          "photo": "process_ekmek_1",
+          "caption": "Çırpılmış yumurta",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Whisking (5441567215).jpg",
+            "artist": "Jeremy Keith from Brighton & Hove, United Kingdom",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Whisking_(5441567215).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Whisking_%285441567215%29.jpg/960px-Whisking_%285441567215%29.jpg",
+            "sha256": "c0b29503e2dad552085f7e60e2e1ccafd503373a3386f0de4870dad2e3cb9e3a"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_mucver_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Tavada mücver",
+      "photoCredit": {
+        "title": "Zucchini & feta fritters (7804257920).jpg",
+        "artist": "Nicole Bratt from Seattle, WA, USA",
+        "license": "CC BY-SA 2.0",
+        "link": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zucchini_%26_feta_fritters_(7804257920).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Zucchini_%26_feta_fritters_%287804257920%29.jpg/960px-Zucchini_%26_feta_fritters_%287804257920%29.jpg",
+        "sha256": "79b53c398c9a511b4cc3103e7e18a90d68cf55aaaf9d135a72c437ff9e30132e"
+      },
+      "more": [
+        {
+          "photo": "process_mucver_detail3",
+          "caption": "Kızaran yüzey",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Zucchini Fritters - Lunch at Yanyali Fehmi Lokantasi (6421047753).jpg",
+            "artist": "William Neuheisel from DC, US",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421047753%29.jpg/960px-Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421047753%29.jpg",
+            "sha256": "8856d3944fbaae1da140efd4c42876f172b81d68a662f5f259f19607d3e6142f"
+          }
+        }
+      ]
+    }
+  ],
+  "dolma": [
+    {
+      "photo": "process_pilav_1",
+      "caption": "Pirinci yıkayıp süzme",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Washing of rice.jpg",
+        "artist": "Daniel Paullll",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Washing_of_rice.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Washing_of_rice.jpg/960px-Washing_of_rice.jpg",
+        "sha256": "0b4e1e90746512acbc5530f3f034ce8bc64275ac2e917172c29381377e7594d9"
+      },
+      "more": [
+        {
+          "photo": "process_domates_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Soğanı yumuşatma",
+          "photoCredit": {
+            "title": "Frying onion.JPG",
+            "artist": "Dnor",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Frying_onion.JPG/960px-Frying_onion.JPG",
+            "sha256": "d2661334649626b0cc96139f7bd283bb19ca7b714cdc72254e461895aac7441a"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_dolma_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Biberleri doldurma",
+      "photoCredit": {
+        "title": "Cooking yalanci dolma.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooking_yalanci_dolma.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cooking_yalanci_dolma.jpg/960px-Cooking_yalanci_dolma.jpg",
+        "sha256": "f5574f233eb1bc6e9db209711c10e93a7516636e789e3de99d48bde374475277"
+      },
+      "more": [
+        {
+          "photo": "process_dolma_detail2",
+          "caption": "Domates kapakları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Полнети пиперки во подготовка 1.jpg",
+            "artist": "Sentimentalna",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D0%BD%D0%B5%D1%82%D0%B8_%D0%BF%D0%B8%D0%BF%D0%B5%D1%80%D0%BA%D0%B8_%D0%B2%D0%BE_%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_1.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%D0%9F%D0%BE%D0%BB%D0%BD%D0%B5%D1%82%D0%B8_%D0%BF%D0%B8%D0%BF%D0%B5%D1%80%D0%BA%D0%B8_%D0%B2%D0%BE_%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_1.jpg/960px-%D0%9F%D0%BE%D0%BB%D0%BD%D0%B5%D1%82%D0%B8_%D0%BF%D0%B8%D0%BF%D0%B5%D1%80%D0%BA%D0%B8_%D0%B2%D0%BE_%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0_1.jpg",
+            "sha256": "5554e46ae85d30ce3fd52ceb7b70562514bd88663b93e8d079ed8bfa05b07337"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_dolma_detail3",
+      "caption": "Tencerede dik diziliş",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Baked stuffed peppers with rice. (3).jpg",
+        "artist": "Wiki leylek",
+        "license": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baked_stuffed_peppers_with_rice._(3).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Baked_stuffed_peppers_with_rice._%283%29.jpg/960px-Baked_stuffed_peppers_with_rice._%283%29.jpg",
+        "sha256": "ea714e9de00aa2ccf7ab279ebf37f723375073eacb232d754aa922a4a4a3dc77"
+      },
+      "more": [
+        {
+          "photo": "process_dolma_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Tencerede dolma",
+          "photoCredit": {
+            "title": "Biber dolma (cooking).jpg",
+            "artist": "E4024",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Biber_dolma_(cooking).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Biber_dolma_%28cooking%29.jpg/960px-Biber_dolma_%28cooking%29.jpg",
+            "sha256": "f8878f381f35473bd31cec5cedb9446e727343a029066fd29b120d903e81cdef"
+          }
+        }
+      ]
+    }
+  ],
+  "mantar": [
+    {
+      "photo": "process_mantar_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Mantar dilimleri",
+      "photoCredit": {
+        "title": "Sliced Mushrooms 1 2018-06-17.JPG",
+        "artist": "FASTILY",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_Mushrooms_1_2018-06-17.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sliced_Mushrooms_1_2018-06-17.JPG/960px-Sliced_Mushrooms_1_2018-06-17.JPG",
+        "sha256": "c9abc64896c01c9d2ff0604de32ed5e1d70deb60746cffe9077bbcc3f9c1a26e"
+      }
+    },
+    {
+      "photo": "process_mantar_detail1",
+      "caption": "Tavaya ilk konduğu an",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Sliced Mushrooms 2 2018-06-17.JPG",
+        "artist": "FASTILY",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_Mushrooms_2_2018-06-17.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sliced_Mushrooms_2_2018-06-17.JPG/960px-Sliced_Mushrooms_2_2018-06-17.JPG",
+        "sha256": "9bcff3485b87a4fb9dbeae081712a83608abd094b84913d9a7ff0667fd76a979"
+      },
+      "more": [
+        {
+          "photo": "process_mantar_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Tavada soteleme",
+          "photoCredit": {
+            "title": "Baby bella mushrooms being sautéed.jpg",
+            "artist": "Cheryl from River City (Richmond), VA, USA",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Baby_bella_mushrooms_being_saut%C3%A9ed.jpg",
+            "download": "https://upload.wikimedia.org/wikipedia/commons/5/59/Baby_bella_mushrooms_being_saut%C3%A9ed.jpg",
+            "sha256": "89ca787bff3d29ac4a391485cb684b0ba5cbd33ba78e052c2d200eef12bbbec1"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_mantar_3",
+      "photoKind": "Teknik örneği",
+      "caption": "İnce kıyılmış sarımsak",
+      "photoCredit": {
+        "title": "Minced garlic at a culinary class in Baozhong Junior High School 2014-11-07.jpg",
+        "artist": "褒忠國中 雲端網",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg/960px-Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "sha256": "f5b4574e82593f6fcd5794cf62733eeca19dcf60b9fabcf8afc65357eb8d5d49"
+      }
+    }
+  ],
+  "sutlac": [
+    {
+      "photo": "process_pilav_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Pirinci yıkama",
+      "photoCredit": {
+        "title": "Washing of rice.jpg",
+        "artist": "Daniel Paullll",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Washing_of_rice.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Washing_of_rice.jpg/960px-Washing_of_rice.jpg",
+        "sha256": "0b4e1e90746512acbc5530f3f034ce8bc64275ac2e917172c29381377e7594d9"
+      },
+      "more": [
+        {
+          "photo": "process_pilav_3",
+          "caption": "Yumuşamış pirinçler",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Basmati rice in pot.jpg",
+            "artist": "Anselm Schüler",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Basmati_rice_in_pot.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Basmati_rice_in_pot.jpg/960px-Basmati_rice_in_pot.jpg",
+            "sha256": "be435173ac75d0537ad921ba38f7595467ecd233bb5810d51a34b8227c3726c6"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_muhallebi_1",
+      "caption": "Sütün ısınması",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Boiling Milk in the Kettle.jpg",
+        "artist": "Erikoinentunnus",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boiling_Milk_in_the_Kettle.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Boiling_Milk_in_the_Kettle.jpg",
+        "sha256": "5be3b02cf4bdf1243685afd5663c990123f28134247ecb70eecb6c0c2b4d86d0"
+      },
+      "more": [
+        {
+          "photo": "process_sutlac_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Sütle pişirme",
+          "photoCredit": {
+            "title": "Rice pudding cooking.jpg",
+            "artist": "Rudi Riet from Washington, DC, United States",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rice_pudding_cooking.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rice_pudding_cooking.jpg/960px-Rice_pudding_cooking.jpg",
+            "sha256": "e67f8c570e58d94d5d2748ee9d2fec85b8575d184a0746a5289ab5e11539a1dd"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_sutlac_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Kaselere paylaştırma",
+      "photoCredit": {
+        "title": "Sütlaç (Turkish rice pudding).jpeg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Turkish_rice_pudding).jpeg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/S%C3%BCtla%C3%A7_%28Turkish_rice_pudding%29.jpeg/960px-S%C3%BCtla%C3%A7_%28Turkish_rice_pudding%29.jpeg",
+        "sha256": "bf4f17b8a6d6222e39a4915bda11b9d3e8da26b40ee8812d466d45a4baf9ca63"
+      },
+      "more": [
+        {
+          "photo": "process_sutlac_detail3",
+          "caption": "Soğuyan sütlacın yüzeyi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Rice pudding cinnamon.jpg",
+            "artist": "Ross Berteig from Monrovia, California, USA",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rice_pudding_cinnamon.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rice_pudding_cinnamon.jpg/960px-Rice_pudding_cinnamon.jpg",
+            "sha256": "09fc428cfafb043b2bb8e156404b6f948bd1451b15e413dcfce79ca5d223a013"
+          }
+        }
+      ]
+    }
+  ],
+  "puding": [
+    {
+      "photo": "process_puding_1",
+      "photoKind": "Malzeme",
+      "caption": "Kakao",
+      "photoCredit": {
+        "title": "Cocoa-powder-1883108.jpg",
+        "artist": "thecakeschool",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cocoa-powder-1883108.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cocoa-powder-1883108.jpg/960px-Cocoa-powder-1883108.jpg",
+        "sha256": "c13c0efdf4b1213b2061d63e700bc6ccbeaa429526c975e69789e0d529151640"
+      },
+      "more": [
+        {
+          "photo": "process_puding_detail1",
+          "caption": "Karıştırma kabında kakao",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Cocoa powder.jpg",
+            "artist": "blair",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cocoa_powder.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cocoa_powder.jpg/960px-Cocoa_powder.jpg",
+            "sha256": "bd5537c6147e5254b8d607de3c72848b34bfe5e619cb2028edc89379c61d2d38"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_puding_2",
+      "photoKind": "Doku örneği",
+      "caption": "Yoğun çikolata dokusu",
+      "photoCredit": {
+        "title": "Melting chocolate - step 6.JPG",
+        "artist": "me (w:User:pfctdayelise)",
+        "license": "CC BY-SA 2.5",
+        "link": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Melting_chocolate_-_step_6.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Melting_chocolate_-_step_6.JPG/960px-Melting_chocolate_-_step_6.JPG",
+        "sha256": "c3db1b56851415921d6099fabd531922d150b2fba9f700652ad98a334efc0a15"
+      }
+    },
+    {
+      "photo": "process_puding_detail2",
+      "caption": "Çikolata parçaları",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Melting Chocolate in Double Boiler.jpg",
+        "artist": "John V. Pozniak",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Melting_Chocolate_in_Double_Boiler.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Melting_Chocolate_in_Double_Boiler.jpg/960px-Melting_Chocolate_in_Double_Boiler.jpg",
+        "sha256": "80bb7662861eaa6b939d6aa90efa3560a50b4cf60ebba4601334d2722bab109b"
+      },
+      "more": [
+        {
+          "photo": "process_puding_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Çikolatayı eritme",
+          "photoCredit": {
+            "title": "Melted chocolate (6547776815).jpg",
+            "artist": "Lenore Edman from Sunnyvale, CA",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Melted_chocolate_(6547776815).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Melted_chocolate_%286547776815%29.jpg/960px-Melted_chocolate_%286547776815%29.jpg",
+            "sha256": "1e7343dc93ecaeced4c9968e87d23d39e39f29ad86148d386907656303382475"
+          }
+        }
+      ]
+    }
+  ],
+  "elma": [
+    {
+      "photo": "process_elma_detail1",
+      "caption": "Bütün elmalar",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Empire and Roxbury Russet apples in Ipswich Mass.jpg",
+        "artist": "Jane023",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Empire_and_Roxbury_Russet_apples_in_Ipswich_Mass.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Empire_and_Roxbury_Russet_apples_in_Ipswich_Mass.jpg/960px-Empire_and_Roxbury_Russet_apples_in_Ipswich_Mass.jpg",
+        "sha256": "07ec182bf3a8d5b076ad36bfae37dfb852917c38a565f1c3ba05e3cf9bcdce6c"
+      },
+      "more": [
+        {
+          "photo": "process_elma_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Elmanın kesiti",
+          "photoCredit": {
+            "title": "Sliced apples(GN01158).jpg",
+            "artist": "State Government Photographer",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Sliced_apples(GN01158).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sliced_apples%28GN01158%29.jpg/960px-Sliced_apples%28GN01158%29.jpg",
+            "sha256": "694c652ec91edbcb14447045edb4dc64316ab38356e5e6c001b994392f508252"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_elma_2",
+      "photoKind": "Teknik örneği",
+      "caption": "İç harcın yerleşimi",
+      "photoCredit": {
+        "title": "Stuffed Apple.jpg",
+        "artist": "Bearas",
+        "license": "CC BY 3.0",
+        "link": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stuffed_Apple.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Stuffed_Apple.jpg/960px-Stuffed_Apple.jpg",
+        "sha256": "4d287fda3318e04b3cf17a66dda95cdd3c65bc733372b1de3e4e8c66555e1aae"
+      }
+    },
+    {
+      "photo": "process_elma_3",
+      "photoKind": "Doku örneği",
+      "caption": "Fırında kızarmış elma",
+      "photoCredit": {
+        "title": "Bratäpfel 1.JPG",
+        "artist": "Brücke-Osteuropa",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brat%C3%A4pfel_1.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brat%C3%A4pfel_1.JPG/960px-Brat%C3%A4pfel_1.JPG",
+        "sha256": "d228c8ae88649fe8822d02c11985c87f744147b1a3b5ce32545c78f088e0e19e"
+      },
+      "more": [
+        {
+          "photo": "process_elma_detail2",
+          "caption": "Yumuşayan meyve",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Bratäpfel 4.JPG",
+            "artist": "Brücke-Osteuropa",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Brat%C3%A4pfel_4.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Brat%C3%A4pfel_4.JPG/960px-Brat%C3%A4pfel_4.JPG",
+            "sha256": "0ce2060f9caafbbb229f89498edaa37eb5e1b7c0f28e239b83d577dd85b2cf32"
+          }
+        }
+      ]
+    }
+  ],
+  "avokado": [
+    {
+      "photo": "process_avokado_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Avokadoyu ikiye bölme",
+      "photoCredit": {
+        "title": "Liat Portal for Foodie Disorder - Avocado Halves.jpg",
+        "artist": "HaJunkiyada",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Avocado_Halves.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Liat_Portal_for_Foodie_Disorder_-_Avocado_Halves.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Avocado_Halves.jpg",
+        "sha256": "3c65737c082e0a21348067a1810107f229c35ec1177d9d99271037ab4e4b458d"
+      }
+    },
+    {
+      "photo": "process_avokado_2",
+      "photoKind": "Doku örneği",
+      "caption": "Ezilmiş avokado",
+      "photoCredit": {
+        "title": "Guacamole and chips - Stierch.jpg",
+        "artist": "Missvain",
+        "license": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guacamole_and_chips_-_Stierch.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Guacamole_and_chips_-_Stierch.jpg/960px-Guacamole_and_chips_-_Stierch.jpg",
+        "sha256": "835f7996f78416de2241d37faf281e45857f2b4a48d9c3fb910ab421094bc748"
+      }
+    },
+    {
+      "photo": "process_avokado_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Sebzeleri ince kıyma",
+      "photoCredit": {
+        "title": "Chopping vegetables and preparing spices for a traditional meal.jpg",
+        "artist": "Shixart1985",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopping_vegetables_and_preparing_spices_for_a_traditional_meal.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chopping_vegetables_and_preparing_spices_for_a_traditional_meal.jpg/960px-Chopping_vegetables_and_preparing_spices_for_a_traditional_meal.jpg",
+        "sha256": "f9a3521a291b43244bd5e3296c3b3d41375cabe96e8946917a62ad6cd6e32c53"
+      },
+      "more": [
+        {
+          "photo": "process_avokado_detail1",
+          "caption": "İnce doğranmış sebzeler",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Bell peppers and green onions, chopped, on a plate.jpg",
+            "artist": "MarkTraceur",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bell_peppers_and_green_onions,_chopped,_on_a_plate.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bell_peppers_and_green_onions%2C_chopped%2C_on_a_plate.jpg/960px-Bell_peppers_and_green_onions%2C_chopped%2C_on_a_plate.jpg",
+            "sha256": "e6b5594f49b119c3f7e5811688bc1e6b47c5c4b177e3f20b8eca06153281e46c"
+          }
+        }
+      ]
+    }
+  ],
+  "tost": [
+    {
+      "photo": "process_tost_1",
+      "photoKind": "Malzeme",
+      "caption": "Dilimlenmiş ekmek",
+      "photoCredit": {
+        "title": "A stack of freshly sliced bread.jpg",
+        "artist": "Shixart1985",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_freshly_sliced_bread.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_stack_of_freshly_sliced_bread.jpg/960px-A_stack_of_freshly_sliced_bread.jpg",
+        "sha256": "fa6fb8a64d49fa692fb9acbb2b999dacdfd88de4f1b4cfbdd99e8d52012d1d72"
+      }
+    },
+    {
+      "photo": "process_tost_2",
+      "photoKind": "Malzeme",
+      "caption": "Dilim peynir",
+      "photoCredit": {
+        "title": "White cheddar cheese sliced CNE.jpg",
+        "artist": "CNEcija12345",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_cheddar_cheese_sliced_CNE.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/White_cheddar_cheese_sliced_CNE.jpg/960px-White_cheddar_cheese_sliced_CNE.jpg",
+        "sha256": "4f8d184f40c9959de26100161f46a134afe9f771cab1d08a05738d4f50421b7a"
+      },
+      "more": [
+        {
+          "photo": "process_tost_detail1",
+          "caption": "Dilimlerin üst üste yerleşimi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Cheese ploughman's sandwich.jpg",
+            "artist": "Thumperward",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cheese_ploughman%27s_sandwich.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cheese_ploughman%27s_sandwich.jpg/960px-Cheese_ploughman%27s_sandwich.jpg",
+            "sha256": "fe5ba920ad9031cfc2bbc45039f0680e337d5ea67363f108ab969b5d1367a0b1"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tost_3",
+      "photoKind": "Teknik örneği",
+      "caption": "İki yüzünü kızartma",
+      "photoCredit": {
+        "title": "Grilled Cheese Sandwich on White Bread.jpg",
+        "artist": "Gogerr",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Grilled_Cheese_Sandwich_on_White_Bread.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Grilled_Cheese_Sandwich_on_White_Bread.jpg/960px-Grilled_Cheese_Sandwich_on_White_Bread.jpg",
+        "sha256": "6713503b327c638fff2c864c83ed5a222943eaa58042c8ed3d3494860ed10cd2"
+      }
+    }
+  ],
+  "limonata": [
+    {
+      "photo": "process_limonata_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Limonu sıkma",
+      "photoCredit": {
+        "title": "Juicing the lemons (6027988479).jpg",
+        "artist": "Leslie Seaton from Seattle, WA, USA",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Juicing_the_lemons_(6027988479).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Juicing_the_lemons_%286027988479%29.jpg/960px-Juicing_the_lemons_%286027988479%29.jpg",
+        "sha256": "315b5763366c906badbdc447b49cc072a17f8cbbd84b8c4fa03dc0dbe2f7e7b4"
+      }
+    },
+    {
+      "photo": "process_limonata_2",
+      "photoKind": "Malzeme",
+      "caption": "Taze limon suyu",
+      "photoCredit": {
+        "title": "Lemon juice.jpg",
+        "artist": "David Goehring",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lemon_juice.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lemon_juice.jpg/960px-Lemon_juice.jpg",
+        "sha256": "c021d6bb4154d6a6825ef0cfb186ffbd14e76c95d3bbb85c0a1a077c87eb7180"
+      },
+      "more": [
+        {
+          "photo": "process_limonata_detail1",
+          "caption": "Şeker kristalleri",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Granulated White Sugar with Large Crystals, Bright Side Light.jpg",
+            "artist": "Tobias Erbsland",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Granulated_White_Sugar_with_Large_Crystals,_Bright_Side_Light.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Granulated_White_Sugar_with_Large_Crystals%2C_Bright_Side_Light.jpg/960px-Granulated_White_Sugar_with_Large_Crystals%2C_Bright_Side_Light.jpg",
+            "sha256": "ed051b952bb52e620cf472e7b29593a9179ee1ea5c66cf6ed53e74894def0b46"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_limonata_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Soğuk limonata",
+      "photoCredit": {
+        "title": "Lemonade pitcher and glass.jpg",
+        "artist": "Grandmaster Huon",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Lemonade_pitcher_and_glass.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lemonade_pitcher_and_glass.jpg/960px-Lemonade_pitcher_and_glass.jpg",
+        "sha256": "21dcc5d0d7617e4cf5e5aa3f703855a89eff194dcdbc4d6a1feaa5072a283e15"
+      }
+    }
+  ],
+  "ekmek": [
+    {
+      "photo": "process_ekmek_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Yumurtayı çırpma",
+      "photoCredit": {
+        "title": "Whisking (5441567215).jpg",
+        "artist": "Jeremy Keith from Brighton & Hove, United Kingdom",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Whisking_(5441567215).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Whisking_%285441567215%29.jpg/960px-Whisking_%285441567215%29.jpg",
+        "sha256": "c0b29503e2dad552085f7e60e2e1ccafd503373a3386f0de4870dad2e3cb9e3a"
+      },
+      "more": [
+        {
+          "photo": "process_ekmek_detail1",
+          "caption": "Karışımı çırpma",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Adult and child whisking yellow batter together in a kitchen.jpg",
+            "artist": "Shixart1985",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg/960px-Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg",
+            "sha256": "95b8675f30ceb945e3a6490f707342a6814871f66356a12aaf1c95ad136ba1cd"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tost_1",
+      "photoKind": "Malzeme",
+      "caption": "Ekmek dilimleri",
+      "photoCredit": {
+        "title": "A stack of freshly sliced bread.jpg",
+        "artist": "Shixart1985",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_freshly_sliced_bread.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_stack_of_freshly_sliced_bread.jpg/960px-A_stack_of_freshly_sliced_bread.jpg",
+        "sha256": "fa6fb8a64d49fa692fb9acbb2b999dacdfd88de4f1b4cfbdd99e8d52012d1d72"
+      }
+    },
+    {
+      "photo": "process_ekmek_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Tavada kızartma",
+      "photoCredit": {
+        "title": "French-toast-breakfast-bread-egg-pan-wallpaper-preview.jpg",
+        "artist": "Peakpx",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:French-toast-breakfast-bread-egg-pan-wallpaper-preview.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/French-toast-breakfast-bread-egg-pan-wallpaper-preview.jpg/960px-French-toast-breakfast-bread-egg-pan-wallpaper-preview.jpg",
+        "sha256": "2111fe9443725028ebc5f110bb504f1ed0e6f8547050d49653f3ba6c6f5f8b3a"
+      },
+      "more": [
+        {
+          "photo": "process_ekmek_detail2",
+          "caption": "Kızaran yüzey",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "FrenchToast.JPG",
+            "artist": "Jonathunder",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/FrenchToast.JPG/960px-FrenchToast.JPG",
+            "sha256": "f35ecf4cf583ee8493eb6dd775f289db3995d3a1ad463d138572d64532aebec3"
+          }
+        }
+      ]
+    }
+  ],
+  "gazpacho": [
+    {
+      "photo": "process_gazpacho_1",
+      "photoKind": "Malzeme",
+      "caption": "Gazpaço malzemeleri",
+      "photoCredit": {
+        "title": "Gazpacho ingredients.jpg",
+        "artist": "popsique",
+        "license": "CC BY-SA 2.0",
+        "link": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazpacho_ingredients.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gazpacho_ingredients.jpg/960px-Gazpacho_ingredients.jpg",
+        "sha256": "c21e3c216c76d4a9003d94d7670995bc7290f0abd38accdc67cf24273538740b"
+      },
+      "more": [
+        {
+          "photo": "process_cacik_detail1",
+          "caption": "Küçük salatalık parçaları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped Cucumber.jpg",
+            "artist": "Alabama Extension",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_Cucumber.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chopped_Cucumber.jpg/960px-Chopped_Cucumber.jpg",
+            "sha256": "e695f2bf18598f68a3a55ea694780071b056703cdf7b0a02824106513a5e6427"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_gazpacho_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Sebzeleri blendera alma",
+      "photoCredit": {
+        "title": "Chopped vegetables in blender.jpg",
+        "artist": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_vegetables_in_blender.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Chopped_vegetables_in_blender.jpg/960px-Chopped_vegetables_in_blender.jpg",
+        "sha256": "ffe7ccded3ddb05cd9667f4543f5caa1774d3659388092cde3d9a1dcca61240f"
+      }
+    },
+    {
+      "photo": "process_gazpacho_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Soğuk sunum",
+      "photoCredit": {
+        "title": "Gazpacho in a white bowl.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazpacho_in_a_white_bowl.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Gazpacho_in_a_white_bowl.jpg/960px-Gazpacho_in_a_white_bowl.jpg",
+        "sha256": "b998156cbb5b357d874be3af9a2601b4cea9d473ca891542bfae3ff4c260e7b8"
+      }
+    }
+  ],
+  "patatescorba": [
+    {
+      "photo": "process_sebzecorba_1",
+      "caption": "Eşit kesilmiş havuç",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Chopped carrot 02.jpg",
+        "artist": "Amuzujoe",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_carrot_02.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chopped_carrot_02.jpg/960px-Chopped_carrot_02.jpg",
+        "sha256": "68eeccae10f0d7e520a3cf608cd490cfecb44bbb3288d489d49a2770861b631e"
+      },
+      "more": [
+        {
+          "photo": "process_patatescorba_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Patatesleri kaynatma",
+          "photoCredit": {
+            "title": "Boiling potatoes, enough for 12 (5299865427).jpg",
+            "artist": "benjgibbs",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Boiling_potatoes,_enough_for_12_(5299865427).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Boiling_potatoes%2C_enough_for_12_%285299865427%29.jpg/960px-Boiling_potatoes%2C_enough_for_12_%285299865427%29.jpg",
+            "sha256": "85b1d9f99aad25346c11375c746a11b70676bafb0e74cc9406819ec0550d7ad4"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_domates_1",
+      "caption": "Soğanı kavurma",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Frying onion.JPG",
+        "artist": "Dnor",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Frying_onion.JPG/960px-Frying_onion.JPG",
+        "sha256": "d2661334649626b0cc96139f7bd283bb19ca7b714cdc72254e461895aac7441a"
+      },
+      "more": [
+        {
+          "photo": "process_patatescorba_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Çırparak koyulaştırma",
+          "photoCredit": {
+            "title": "Thickening.jpg",
+            "artist": "Oskila",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Thickening.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Thickening.jpg/960px-Thickening.jpg",
+            "sha256": "0a4ef93af0025fc52d01b1e3ac723c8f61b09465488fc461b5d1ee5930f2a339"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_patatescorba_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Çorbanın sunumu",
+      "photoCredit": {
+        "title": "Soup of the day (carrot and potato) - Vios 2024-01-09.jpg",
+        "artist": "Andy Li",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Soup_of_the_day_(carrot_and_potato)_-_Vios_2024-01-09.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Soup_of_the_day_%28carrot_and_potato%29_-_Vios_2024-01-09.jpg/960px-Soup_of_the_day_%28carrot_and_potato%29_-_Vios_2024-01-09.jpg",
+        "sha256": "33b20cf1d34151562268b30718db556e2369d615506912a51ed2c42cfd7576ff"
+      }
+    }
+  ],
+  "baklava": [
+    {
+      "photo": "process_limonata_1",
+      "caption": "Limon suyu hazırlama",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Juicing the lemons (6027988479).jpg",
+        "artist": "Leslie Seaton from Seattle, WA, USA",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Juicing_the_lemons_(6027988479).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Juicing_the_lemons_%286027988479%29.jpg/960px-Juicing_the_lemons_%286027988479%29.jpg",
+        "sha256": "315b5763366c906badbdc447b49cc072a17f8cbbd84b8c4fa03dc0dbe2f7e7b4"
+      },
+      "more": [
+        {
+          "photo": "process_baklava_1",
+          "photoKind": "Doku örneği",
+          "caption": "Şerbetin kıvamı",
+          "photoCredit": {
+            "title": "Sugar Syrup.jpg",
+            "artist": "DashNistha",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sugar_Syrup.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sugar_Syrup.jpg/960px-Sugar_Syrup.jpg",
+            "sha256": "8059902b391d226be74edd9e5170990a268956d2567de147ef8bffce298b54a7"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_baklava_detail2",
+      "caption": "Eritilmiş tereyağı",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Bowl of melted butter.jpg",
+        "artist": "Douglas P Perkins",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_melted_butter.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bowl_of_melted_butter.jpg/960px-Bowl_of_melted_butter.jpg",
+        "sha256": "2ce06198f2834cfb103b24237a90872b1d1e4ca58d53aba7f55126e2997027be"
+      },
+      "more": [
+        {
+          "photo": "process_borek_1",
+          "caption": "Yufkanın inceliği",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Yufka-opening the dough.jpg",
+            "artist": "Mussklprozz",
+            "license": "CC BY-SA 3.0",
+            "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Yufka-opening_the_dough.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Yufka-opening_the_dough.jpg/960px-Yufka-opening_the_dough.jpg",
+            "sha256": "7fa6a51034a07dcd929ab5a1dc30a410cbf6a6dabd53446599a63aa62d378447"
+          }
+        },
+        {
+          "photo": "process_baklava_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Yufkaları serme",
+          "photoCredit": {
+            "title": "Phyllo bed.jpg",
+            "artist": "Emma Jane",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Phyllo_bed.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Phyllo_bed.jpg/960px-Phyllo_bed.jpg",
+            "sha256": "ef778361ad44f064b444f02bfcb779d0e924a46f31e1e2ee440a4edc42215bea"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_baklava_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Pişmiş baklava dilimleri",
+      "photoCredit": {
+        "title": "Baklava ve havuç dilimi.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baklava_ve_havu%C3%A7_dilimi.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Baklava_ve_havu%C3%A7_dilimi.jpg/960px-Baklava_ve_havu%C3%A7_dilimi.jpg",
+        "sha256": "5d3e04fb1f0ff1eb2a0771c344fbd0eb7f69032b5362b260c53590f180a30bfd"
+      },
+      "more": [
+        {
+          "photo": "process_baklava_detail4",
+          "caption": "Dilimin iç katları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Twlight Deli & Cafe Walnut Baklava (15814016801).jpg",
+            "artist": "Willis Lam",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Twlight_Deli_%26_Cafe_Walnut_Baklava_(15814016801).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Twlight_Deli_%26_Cafe_Walnut_Baklava_%2815814016801%29.jpg/960px-Twlight_Deli_%26_Cafe_Walnut_Baklava_%2815814016801%29.jpg",
+            "sha256": "f7b5ea8bd055181581f9dc949f56b33e86fdcf20a3dae53e70fb3651d7cd6fe5"
+          }
+        }
+      ]
+    }
+  ],
+  "sebzecorba": [
+    {
+      "photo": "process_sebzecorba_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Sebzeleri küp doğrama",
+      "photoCredit": {
+        "title": "Chopped carrot 02.jpg",
+        "artist": "Amuzujoe",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_carrot_02.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chopped_carrot_02.jpg/960px-Chopped_carrot_02.jpg",
+        "sha256": "68eeccae10f0d7e520a3cf608cd490cfecb44bbb3288d489d49a2770861b631e"
+      },
+      "more": [
+        {
+          "photo": "process_pure_1",
+          "caption": "Doğranmış patatesler",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "20 Baby potatoes - young potatoes cleaned and cut before cooking - British cuisine.jpg",
+            "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+            "license": "CC BY 3.0",
+            "link": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg/960px-20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "sha256": "3fce3a719163f80e957fb46f3925c711f68b3d127cead4c453ccb5ce000b1564"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_sebzecorba_detail2",
+      "caption": "Tencerede eşit boy parçalar",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Vegetable soup 2.jpg",
+        "artist": "Tiia Monto",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vegetable_soup_2.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Vegetable_soup_2.jpg/960px-Vegetable_soup_2.jpg",
+        "sha256": "a82d5927ec3196e3a070fc967bd7830d580ed2304ff936ac5d2fd523b4c2485d"
+      },
+      "more": [
+        {
+          "photo": "process_sebzecorba_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Tencerede kaynatma",
+          "photoCredit": {
+            "title": "Traditional vegetable soup cooking in Uganda\".jpg",
+            "artist": "Oliversamson1",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Traditional_vegetable_soup_cooking_in_Uganda%22.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Traditional_vegetable_soup_cooking_in_Uganda%22.jpg/960px-Traditional_vegetable_soup_cooking_in_Uganda%22.jpg",
+            "sha256": "34d230423dcbaf302ca80d45bf91560bf35027822e39405eb639ece5b146ef4d"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tost_1",
+      "photoKind": "Malzeme",
+      "caption": "Dilimlenmiş ekmek",
+      "photoCredit": {
+        "title": "A stack of freshly sliced bread.jpg",
+        "artist": "Shixart1985",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_freshly_sliced_bread.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_stack_of_freshly_sliced_bread.jpg/960px-A_stack_of_freshly_sliced_bread.jpg",
+        "sha256": "fa6fb8a64d49fa692fb9acbb2b999dacdfd88de4f1b4cfbdd99e8d52012d1d72"
+      }
+    }
+  ],
+  "naan": [
+    {
+      "photo": "process_naan_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Hamuru yoğurma",
+      "photoCredit": {
+        "title": "Kneading Chapati Dough 04.jpg",
+        "artist": "Ssemmanda will",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kneading_Chapati_Dough_04.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kneading_Chapati_Dough_04.jpg/960px-Kneading_Chapati_Dough_04.jpg",
+        "sha256": "9a4ff54850b5252737ab48650054fc44f5406ec3818d12d0aea86f8329348acb"
+      },
+      "more": [
+        {
+          "photo": "process_gozleme_1",
+          "caption": "Dinlenen hamur",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Craisin bread dough.jpg",
+            "artist": "Ruth Hartnup",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Craisin_bread_dough.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Craisin_bread_dough.jpg/960px-Craisin_bread_dough.jpg",
+            "sha256": "b12411f9050fbfa205b8ca4687c80a3493af2ad4f8db7a3820ccc765ca2ce7db"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_naan_detail2",
+      "caption": "Bezelerin boyu",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Round spiralled ball of dough.jpg",
+        "artist": "Rajettan",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Round_spiralled_ball_of_dough.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Round_spiralled_ball_of_dough.jpg/960px-Round_spiralled_ball_of_dough.jpg",
+        "sha256": "0c1f76d1f4fe02fbcbf2833597218d077d0467ec62c544f45e1e6e9a35ded4b6"
+      },
+      "more": [
+        {
+          "photo": "process_naan_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Hamuru açma",
+          "photoCredit": {
+            "title": "Rolling pin and cookie dough -2 (11539971944).jpg",
+            "artist": "photochem_PA from State College, PA, USA",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rolling_pin_and_cookie_dough_-2_(11539971944).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rolling_pin_and_cookie_dough_-2_%2811539971944%29.jpg/960px-Rolling_pin_and_cookie_dough_-2_%2811539971944%29.jpg",
+            "sha256": "152f3016412f914d0f102e9a6dec6dc5f58b82faff790e1a8e35f2f5e645fa5a"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_naan_3",
+      "photoKind": "Doku örneği",
+      "caption": "Ekmeğin kızaran yüzeyi",
+      "photoCredit": {
+        "title": "Naan baked in Tandoor.jpg",
+        "artist": "Ravi Dwivedi",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Naan_baked_in_Tandoor.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Naan_baked_in_Tandoor.jpg/960px-Naan_baked_in_Tandoor.jpg",
+        "sha256": "665016710b47cc66559a87c799f8c5d50a564a9762957c7d842cc382c7bfa985"
+      },
+      "more": [
+        {
+          "photo": "process_naan_detail3",
+          "caption": "Ekmeğin kabarcıkları",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Plain Naan.jpg",
+            "artist": "Nandhinikandhasamy",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Plain_Naan.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Plain_Naan.jpg/960px-Plain_Naan.jpg",
+            "sha256": "3391a6757bc6b724eabaf9aace0d8d2df62290917321b3e35efa95c88392ae01"
+          }
+        }
+      ]
+    }
+  ],
+  "lahana": [
+    {
+      "photo": "process_coban_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Sosu çırpma",
+      "photoCredit": {
+        "title": "Making vinaigrette.jpg",
+        "artist": "jeffreyw",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Making_vinaigrette.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Making_vinaigrette.jpg/960px-Making_vinaigrette.jpg",
+        "sha256": "1bca3689222d0debb7b543442dc328fe3be907ad128c5b5f7ee11ee614279a2f"
+      }
+    },
+    {
+      "photo": "process_lahana_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Lahanayı kıyma",
+      "photoCredit": {
+        "title": "Chopped cabbage image.jpg",
+        "artist": "Harriwillz",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_cabbage_image.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Chopped_cabbage_image.jpg/960px-Chopped_cabbage_image.jpg",
+        "sha256": "e95f11f99c081732e6da24bce00e86ab018f1b276e67b89f2ca394df90488836"
+      },
+      "more": [
+        {
+          "photo": "process_lahana_detail1",
+          "caption": "Kırmızı soğanın kesimi",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped red onion.jpg",
+            "artist": "Robert Loescher",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_red_onion.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Chopped_red_onion.jpg/960px-Chopped_red_onion.jpg",
+            "sha256": "d88b33965f266e1d12e7b49aef40bcf508d56a54f497b19604cd72bf1b798943"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_lahana_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Dinlenmiş salata",
+      "photoCredit": {
+        "title": "Coleslaw (3173259085).jpg",
+        "artist": "David Pursehouse from Kawasaki, Japan",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coleslaw_(3173259085).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Coleslaw_%283173259085%29.jpg/960px-Coleslaw_%283173259085%29.jpg",
+        "sha256": "b7c936dee473dae9f1c0cb494e4efc49122934a777c9238674a5ca4dd0bf1eaa"
+      }
+    }
+  ],
+  "falafel": [
+    {
+      "photo": "process_pilav_2",
+      "caption": "Nohut taneleri",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Ordinary chickpeas in a ceramic bowl.jpg",
+        "artist": "AlixSaz",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg/960px-Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+        "sha256": "24e38dd35f2ea6db09ac4a7ac0bb3a007c6ebd1f505ffa78ed1e1ebbebc7835e"
+      },
+      "more": [
+        {
+          "photo": "process_falafel_1",
+          "photoKind": "Doku örneği",
+          "caption": "Çekilmiş falafel harcı",
+          "photoCredit": {
+            "title": "Falafel mixture.JPG",
+            "artist": "Miansari66",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Falafel_mixture.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Falafel_mixture.JPG/960px-Falafel_mixture.JPG",
+            "sha256": "6621dbd3f1c0c85064643cc2409438e89447ec619f3f7ca76f9802e52a3883fe"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_falafel_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Köftelere şekil verme",
+      "photoCredit": {
+        "title": "Preparing falafel 1709.JPG",
+        "artist": "Hynek Moravec",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Preparing_falafel_1709.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Preparing_falafel_1709.JPG/960px-Preparing_falafel_1709.JPG",
+        "sha256": "f334d19748210c5ae557f20842768fe095d8ac3347f52b7bba9856bc088fe379"
+      },
+      "more": [
+        {
+          "photo": "process_falafel_detail2",
+          "caption": "Köftelerin boyutu",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Falafel balls of different sizes.jpg",
+            "artist": "HitroMilanese",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Falafel_balls_of_different_sizes.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Falafel_balls_of_different_sizes.jpg/960px-Falafel_balls_of_different_sizes.jpg",
+            "sha256": "74be5072b37041b1c89c0cc440b25e293be08988679e5205f9522bc1d51cec48"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_falafel_3",
+      "photoKind": "Doku örneği",
+      "caption": "Kızarmış falafel",
+      "photoCredit": {
+        "title": "Meatballs and falafel balls on a plate.jpg",
+        "artist": "JIP",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meatballs_and_falafel_balls_on_a_plate.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Meatballs_and_falafel_balls_on_a_plate.jpg/960px-Meatballs_and_falafel_balls_on_a_plate.jpg",
+        "sha256": "dfb067f25e4ec1e8125a61a7968ac663cfc849b478714d28a55ef7b7e09ddb2f"
+      },
+      "more": [
+        {
+          "photo": "process_falafel_detail3",
+          "caption": "Kızarmış kabuk",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Falafels 2.jpg",
+            "artist": "Popo le Chien",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg",
+            "sha256": "3fc4ff877b0f06145698f016bc2d5d0520e535e85cba9b6277097019fa530243"
+          }
+        }
+      ]
+    }
+  ],
+  "lokum": [
+    {
+      "photo": "process_lokum_detail1",
+      "caption": "Şeker kristalleri",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Granulated White Sugar with Large Crystals, Bright Front Light.jpg",
+        "artist": "Tobias Erbsland",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Granulated_White_Sugar_with_Large_Crystals,_Bright_Front_Light.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Granulated_White_Sugar_with_Large_Crystals%2C_Bright_Front_Light.jpg/960px-Granulated_White_Sugar_with_Large_Crystals%2C_Bright_Front_Light.jpg",
+        "sha256": "ea754c73ed59d4928676d934d293919ca8e1e0f54e7651fc1abdc6ad942a8873"
+      },
+      "more": [
+        {
+          "photo": "process_baklava_1",
+          "photoKind": "Doku örneği",
+          "caption": "Şeker şurubu",
+          "photoCredit": {
+            "title": "Sugar Syrup.jpg",
+            "artist": "DashNistha",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sugar_Syrup.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sugar_Syrup.jpg/960px-Sugar_Syrup.jpg",
+            "sha256": "8059902b391d226be74edd9e5170990a268956d2567de147ef8bffce298b54a7"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_lokum_detail2",
+      "caption": "Antep fıstığının kabuğu",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Pistachios in shells.jpg",
+        "artist": "Madmaxmarchhare at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pistachios_in_shells.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pistachios_in_shells.jpg/960px-Pistachios_in_shells.jpg",
+        "sha256": "1223c86d1881aec7744cdfa0477f01da3922ae3c47456cb53dad2f784fb06a13"
+      },
+      "more": [
+        {
+          "photo": "process_lokum_2",
+          "photoKind": "Malzeme",
+          "caption": "Ayıklanmış Antep fıstığı",
+          "photoCredit": {
+            "title": "2020-06-12 19 15 02 A sample of Gold Emblem Roasted Shelled Pistachios with sea salt in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+            "artist": "Famartin",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2020-06-12_19_15_02_A_sample_of_Gold_Emblem_Roasted_Shelled_Pistachios_with_sea_salt_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2020-06-12_19_15_02_A_sample_of_Gold_Emblem_Roasted_Shelled_Pistachios_with_sea_salt_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2020-06-12_19_15_02_A_sample_of_Gold_Emblem_Roasted_Shelled_Pistachios_with_sea_salt_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+            "sha256": "e07d58a382a80e7b3f4db81788b553ab6a97e43f0d2e2db1f2cfb69165c480c8"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_lokum_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Kesilmiş lokumlar",
+      "photoCredit": {
+        "title": "Turkish Delight with pistachio.jpg",
+        "artist": "Maurice Flesier",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Turkish_Delight_with_pistachio.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Turkish_Delight_with_pistachio.jpg/960px-Turkish_Delight_with_pistachio.jpg",
+        "sha256": "0473554f28b6df5d6e4e3284f4a9e96b18b08ad4df08a2a62a51388d65f5eeed"
+      },
+      "more": [
+        {
+          "photo": "process_lokum_detail3",
+          "caption": "Lokum parçalarının aralığı",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Turkish Delight lokum.jpg",
+            "artist": "Chris Brown",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Turkish_Delight_lokum.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Turkish_Delight_lokum.jpg/960px-Turkish_Delight_lokum.jpg",
+            "sha256": "7249ada7958b90fe79c69331c624e7844b66d53256aa35dd6b1b3ea2b80d70b9"
+          }
+        }
+      ]
+    }
+  ],
+  "gozleme": [
+    {
+      "photo": "process_naan_1",
+      "caption": "Hamur yoğurma",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Kneading Chapati Dough 04.jpg",
+        "artist": "Ssemmanda will",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kneading_Chapati_Dough_04.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kneading_Chapati_Dough_04.jpg/960px-Kneading_Chapati_Dough_04.jpg",
+        "sha256": "9a4ff54850b5252737ab48650054fc44f5406ec3818d12d0aea86f8329348acb"
+      },
+      "more": [
+        {
+          "photo": "process_gozleme_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Mayalanmış hamur",
+          "photoCredit": {
+            "title": "Craisin bread dough.jpg",
+            "artist": "Ruth Hartnup",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Craisin_bread_dough.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Craisin_bread_dough.jpg/960px-Craisin_bread_dough.jpg",
+            "sha256": "b12411f9050fbfa205b8ca4687c80a3493af2ad4f8db7a3820ccc765ca2ce7db"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_borek_1",
+      "caption": "İnce açılmış yufka",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Yufka-opening the dough.jpg",
+        "artist": "Mussklprozz",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yufka-opening_the_dough.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Yufka-opening_the_dough.jpg/960px-Yufka-opening_the_dough.jpg",
+        "sha256": "7fa6a51034a07dcd929ab5a1dc30a410cbf6a6dabd53446599a63aa62d378447"
+      },
+      "more": [
+        {
+          "photo": "process_gozleme_2",
+          "photoKind": "Teknik örneği",
+          "caption": "İç malzemeyi yerleştirme",
+          "photoCredit": {
+            "title": "Gözleme Break (6335105588).jpg",
+            "artist": "William Neuheisel from DC, US",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme_Break_(6335105588).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/G%C3%B6zleme_Break_%286335105588%29.jpg/960px-G%C3%B6zleme_Break_%286335105588%29.jpg",
+            "sha256": "75b5642ab1956f7bf8a9509be073496560faa2e060f82f7bf95f3d05a387183b"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_gozleme_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Sacda gözleme",
+      "photoCredit": {
+        "title": "Gözleme cooking.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme_cooking.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/G%C3%B6zleme_cooking.jpg/960px-G%C3%B6zleme_cooking.jpg",
+        "sha256": "d250ab8109c1f045d0098e2b287a59694076e0716309f19084d96938d7104596"
+      },
+      "more": [
+        {
+          "photo": "process_gozleme_detail3",
+          "caption": "Kızaran benekler",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Gözleme.JPG",
+            "artist": "Maderibeyza",
+            "license": "CC BY-SA 3.0",
+            "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme.JPG",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/G%C3%B6zleme.JPG/960px-G%C3%B6zleme.JPG",
+            "sha256": "b26145063bac27692061f7dfa61196e320eaa0b955d960f1dc518da75f1d8841"
+          }
+        }
+      ]
+    }
+  ],
+  "ayran": [
+    {
+      "photo": "process_ayran_1",
+      "photoKind": "Malzeme",
+      "caption": "Ev yoğurdu",
+      "photoCredit": {
+        "title": "Sampling finished yogurt.jpg",
+        "artist": "Dvortygirl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sampling_finished_yogurt.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sampling_finished_yogurt.jpg/960px-Sampling_finished_yogurt.jpg",
+        "sha256": "3c67c1a0de160bf36d353e878df69b9d8bc6a8de5115f46f442c699bd6400b33"
+      }
+    },
+    {
+      "photo": "process_cacik_1",
+      "photoKind": "Doku örneği",
+      "caption": "Açılmış yoğurt",
+      "photoCredit": {
+        "title": "Yoghurt in bowl 011715.jpg",
+        "artist": "Susan Slater",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yoghurt_in_bowl_011715.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yoghurt_in_bowl_011715.jpg/960px-Yoghurt_in_bowl_011715.jpg",
+        "sha256": "aa5fc177691856f798f03535e2d80d433b3bf304ec4ca60d069fd4934e3798e2"
+      }
+    },
+    {
+      "photo": "process_ayran_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Köpüklü ayran",
+      "photoCredit": {
+        "title": "Köpüklü ayran (Foamy ayran).jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6p%C3%BCkl%C3%BC_ayran_(Foamy_ayran).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/K%C3%B6p%C3%BCkl%C3%BC_ayran_%28Foamy_ayran%29.jpg/960px-K%C3%B6p%C3%BCkl%C3%BC_ayran_%28Foamy_ayran%29.jpg",
+        "sha256": "68fb844e28666b7e38dd80da38aba9b7900d810a9090d49c96db4ae169251b72"
+      },
+      "more": [
+        {
+          "photo": "process_ayran_detail1",
+          "caption": "Köpüğün yüzeyde toplanması",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Selbst gemachter Ayran im original-türkischen Glas.jpg",
+            "artist": "Manfred&Barbara Aulbach",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Selbst_gemachter_Ayran_im_original-t%C3%BCrkischen_Glas.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Selbst_gemachter_Ayran_im_original-t%C3%BCrkischen_Glas.jpg/960px-Selbst_gemachter_Ayran_im_original-t%C3%BCrkischen_Glas.jpg",
+            "sha256": "fd0c9b44983803be073e856c73494521eac9f56a6058e83e60a5ee7596176679"
+          }
+        }
+      ]
+    }
+  ],
+  "waffle": [
+    {
+      "photo": "process_waffle_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Ayrılmış yumurta sarısı",
+      "photoCredit": {
+        "title": "Egg yolk (26156600826).jpg",
+        "artist": "Kumpei Shiraishi from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk_(26156600826).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Egg_yolk_%2826156600826%29.jpg/960px-Egg_yolk_%2826156600826%29.jpg",
+        "sha256": "816d6c2c1b52daa40d3f1e175c575aeb735c68fa1ef3195e6b35a23a88c634f6"
+      }
+    },
+    {
+      "photo": "process_ekmek_detail1",
+      "caption": "Sıvı karışımı çırpma",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Adult and child whisking yellow batter together in a kitchen.jpg",
+        "artist": "Shixart1985",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg/960px-Adult_and_child_whisking_yellow_batter_together_in_a_kitchen.jpg",
+        "sha256": "95b8675f30ceb945e3a6490f707342a6814871f66356a12aaf1c95ad136ba1cd"
+      },
+      "more": [
+        {
+          "photo": "process_waffle_2",
+          "photoKind": "Doku örneği",
+          "caption": "Waffle harcı",
+          "photoCredit": {
+            "title": "Waffle iron and Batter Bowl.jpg",
+            "artist": "Doug",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Waffle_iron_and_Batter_Bowl.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Waffle_iron_and_Batter_Bowl.jpg/960px-Waffle_iron_and_Batter_Bowl.jpg",
+            "sha256": "13c841b4cf7f8234a16bfd3d5096cc732a2ae95b61eb1ba12b1304e80cbb8144"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_waffle_detail2",
+      "caption": "Pişirme yüzeyindeki gözler",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Waffle Maker.jpg",
+        "artist": "Donovan Govan.",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Waffle_Maker.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Waffle_Maker.jpg/960px-Waffle_Maker.jpg",
+        "sha256": "ecabe4cf3447a5f01084d79228db4b5439ec47e3cd92be8d8e55e35ec5a64716"
+      },
+      "more": [
+        {
+          "photo": "process_waffle_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Makineye dökme",
+          "photoCredit": {
+            "title": "Waffle batter in the waffle iron in Kłóbka, Włocławek County, Kuyavian-Pomeranian Voivodeship, Poland, August 2022.jpg",
+            "artist": "MichalPL",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Waffle_batter_in_the_waffle_iron_in_K%C5%82%C3%B3bka,_W%C5%82oc%C5%82awek_County,_Kuyavian-Pomeranian_Voivodeship,_Poland,_August_2022.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Waffle_batter_in_the_waffle_iron_in_K%C5%82%C3%B3bka%2C_W%C5%82oc%C5%82awek_County%2C_Kuyavian-Pomeranian_Voivodeship%2C_Poland%2C_August_2022.jpg/960px-Waffle_batter_in_the_waffle_iron_in_K%C5%82%C3%B3bka%2C_W%C5%82oc%C5%82awek_County%2C_Kuyavian-Pomeranian_Voivodeship%2C_Poland%2C_August_2022.jpg",
+            "sha256": "0dad498818bb7786d6581c3dc1bf07ce48d33c4fc7b45b976ea5627dd66a552a"
+          }
+        }
+      ]
+    }
+  ],
+  "sarimsak": [
+    {
+      "photo": "process_sarimsak_1",
+      "photoKind": "Malzeme",
+      "caption": "Baget dilimleri",
+      "photoCredit": {
+        "title": "Bread-breakfast-baguette-sliced (24244220141).jpg",
+        "artist": "www.Pixel.la Free Stock Photos",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bread-breakfast-baguette-sliced_(24244220141).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bread-breakfast-baguette-sliced_%2824244220141%29.jpg/960px-Bread-breakfast-baguette-sliced_%2824244220141%29.jpg",
+        "sha256": "9b7bb5752185828e07ea636f1ef7b31a8e6aab8dee481c51770f1a69f0ed01b7"
+      }
+    },
+    {
+      "photo": "process_mantar_3",
+      "photoKind": "Teknik örneği",
+      "caption": "Sarımsağı kıyma",
+      "photoCredit": {
+        "title": "Minced garlic at a culinary class in Baozhong Junior High School 2014-11-07.jpg",
+        "artist": "褒忠國中 雲端網",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg/960px-Minced_garlic_at_a_culinary_class_in_Baozhong_Junior_High_School_2014-11-07.jpg",
+        "sha256": "f5b4574e82593f6fcd5794cf62733eeca19dcf60b9fabcf8afc65357eb8d5d49"
+      },
+      "more": [
+        {
+          "photo": "process_sarimsak_detail1",
+          "caption": "Yağın yumuşamadan önceki hâli",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Garlic Vegan Butter (6781437742).jpg",
+            "artist": "Veganbaking.net from USA",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Garlic_Vegan_Butter_(6781437742).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Garlic_Vegan_Butter_%286781437742%29.jpg/960px-Garlic_Vegan_Butter_%286781437742%29.jpg",
+            "sha256": "ebfdfde96237560caedd1cc3dab92e7663518b7b788603907a2d005a23d42b88"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_sarimsak_detail2",
+      "caption": "Yağın ekmeğe yayılması",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Home made garlic bread 2022.jpg",
+        "artist": "Infrogmation of New Orleans",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Home_made_garlic_bread_2022.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Home_made_garlic_bread_2022.jpg/960px-Home_made_garlic_bread_2022.jpg",
+        "sha256": "8d0a2f606c13eb514b87c3f83ae5af7b5ee00ccacf79084ef9b2cb79804c369e"
+      },
+      "more": [
+        {
+          "photo": "process_sarimsak_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Fırında baget",
+          "photoCredit": {
+            "title": "Garlic bread baguettes 1.jpg",
+            "artist": "Infrogmation",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Garlic_bread_baguettes_1.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Garlic_bread_baguettes_1.jpg/960px-Garlic_bread_baguettes_1.jpg",
+            "sha256": "f31679db0220944ab2ac78c51ec22a27cbb5e649871bc5990a7ca821ddedc3d7"
+          }
+        }
+      ]
+    }
+  ],
+  "tarhana": [
+    {
+      "photo": "process_tarhana_1",
+      "photoKind": "Malzeme",
+      "caption": "Kuru tarhana",
+      "photoCredit": {
+        "title": "Tarhana 01.JPG",
+        "artist": "Zeynel Cebeci",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarhana_01.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Tarhana_01.JPG/960px-Tarhana_01.JPG",
+        "sha256": "b62803e477e9f2429919398e92beca88d6c86634f53f6154067ac105e3abc8d6"
+      },
+      "more": [
+        {
+          "photo": "process_tarhana_detail1",
+          "caption": "Kuru tarhana paketinde doku",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Tarhana (Cerezlik).jpg",
+            "artist": "Martin Henke",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Tarhana_(Cerezlik).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tarhana_%28Cerezlik%29.jpg/960px-Tarhana_%28Cerezlik%29.jpg",
+            "sha256": "de68783879b51c83ded858a6bb1394dfb855a8fbefcddddc58e40c52117c0ce7"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tarhana_2",
+      "photoKind": "Malzeme",
+      "caption": "Domates salçası",
+      "photoCredit": {
+        "title": "Tomato paste can.jpg",
+        "artist": "Jon Sullivan",
+        "license": "Public domain",
+        "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomato_paste_can.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tomato_paste_can.jpg/960px-Tomato_paste_can.jpg",
+        "sha256": "fae082d1e3b4c3e11df0dbe5651f8906d95bb630d605e2499d4d6d53a4727257"
+      }
+    },
+    {
+      "photo": "process_tarhana_3",
+      "photoKind": "Doku örneği",
+      "caption": "Çorbanın kıvamı",
+      "photoCredit": {
+        "title": "Tarhana soup in Ankara.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarhana_soup_in_Ankara.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tarhana_soup_in_Ankara.jpg/960px-Tarhana_soup_in_Ankara.jpg",
+        "sha256": "db6c937f43d84a0e99ee6fa5ff0aa67eff3ed44554dd246830664565c0f70bba"
+      }
+    }
+  ],
+  "borek": [
+    {
+      "photo": "process_borek_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Yufkayı açma",
+      "photoCredit": {
+        "title": "Yufka-opening the dough.jpg",
+        "artist": "Mussklprozz",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yufka-opening_the_dough.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Yufka-opening_the_dough.jpg/960px-Yufka-opening_the_dough.jpg",
+        "sha256": "7fa6a51034a07dcd929ab5a1dc30a410cbf6a6dabd53446599a63aa62d378447"
+      },
+      "more": [
+        {
+          "photo": "process_baklava_2",
+          "caption": "Üst üste ince yufkalar",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Phyllo bed.jpg",
+            "artist": "Emma Jane",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Phyllo_bed.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Phyllo_bed.jpg/960px-Phyllo_bed.jpg",
+            "sha256": "ef778361ad44f064b444f02bfcb779d0e924a46f31e1e2ee440a4edc42215bea"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_baklava_detail2",
+      "caption": "Eritilmiş tereyağı",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Bowl of melted butter.jpg",
+        "artist": "Douglas P Perkins",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_melted_butter.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bowl_of_melted_butter.jpg/960px-Bowl_of_melted_butter.jpg",
+        "sha256": "2ce06198f2834cfb103b24237a90872b1d1e4ca58d53aba7f55126e2997027be"
+      },
+      "more": [
+        {
+          "photo": "process_borek_2",
+          "photoKind": "Teknik örneği",
+          "caption": "Sarılmış börekler",
+          "photoCredit": {
+            "title": "Baked stuffed peppers with rice. (1).jpg",
+            "artist": "Wiki leylek",
+            "license": "CC BY 4.0",
+            "link": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Baked_stuffed_peppers_with_rice._(1).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Baked_stuffed_peppers_with_rice._%281%29.jpg/960px-Baked_stuffed_peppers_with_rice._%281%29.jpg",
+            "sha256": "2883eba79fdb840f951d179eed02dab5988d6c114b4fd260d2180ec51da6459b"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_borek_3",
+      "photoKind": "Doku örneği",
+      "caption": "Fırında kızarmış yufka",
+      "photoCredit": {
+        "title": "Peynirli börek.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peynirli_b%C3%B6rek.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Peynirli_b%C3%B6rek.jpg/960px-Peynirli_b%C3%B6rek.jpg",
+        "sha256": "88ffe895ca48e799d3490e774304525695a790096dd7ff9f2a9c50745c27a08c"
+      },
+      "more": [
+        {
+          "photo": "process_borek_detail3",
+          "caption": "Dilimin içi ve dışı",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Börek with goat cheese (Marash style).jpg",
+            "artist": "E4024",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:B%C3%B6rek_with_goat_cheese_(Marash_style).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/B%C3%B6rek_with_goat_cheese_%28Marash_style%29.jpg/960px-B%C3%B6rek_with_goat_cheese_%28Marash_style%29.jpg",
+            "sha256": "702273a38dcfe562e044cb798327cd5062a4f7c2f3c029b41ed04bbc2d7de277"
+          }
+        }
+      ]
+    }
+  ],
+  "muhallebi": [
+    {
+      "photo": "process_muhallebi_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Sütü ısıtma",
+      "photoCredit": {
+        "title": "Boiling Milk in the Kettle.jpg",
+        "artist": "Erikoinentunnus",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boiling_Milk_in_the_Kettle.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Boiling_Milk_in_the_Kettle.jpg",
+        "sha256": "5be3b02cf4bdf1243685afd5663c990123f28134247ecb70eecb6c0c2b4d86d0"
+      },
+      "more": [
+        {
+          "photo": "process_sutlac_2",
+          "caption": "Sütü kısık ateşte tutma",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Rice pudding cooking.jpg",
+            "artist": "Rudi Riet from Washington, DC, United States",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rice_pudding_cooking.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rice_pudding_cooking.jpg/960px-Rice_pudding_cooking.jpg",
+            "sha256": "e67f8c570e58d94d5d2748ee9d2fec85b8575d184a0746a5289ab5e11539a1dd"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_patatescorba_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Çırparak kıvam verme",
+      "photoCredit": {
+        "title": "Thickening.jpg",
+        "artist": "Oskila",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thickening.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Thickening.jpg/960px-Thickening.jpg",
+        "sha256": "0a4ef93af0025fc52d01b1e3ac723c8f61b09465488fc461b5d1ee5930f2a339"
+      }
+    },
+    {
+      "photo": "process_muhallebi_detail2",
+      "caption": "Geniş kapta dinlendirme",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Muhallebi with mastic.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muhallebi_with_mastic.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Muhallebi_with_mastic.jpg/960px-Muhallebi_with_mastic.jpg",
+        "sha256": "38c78cb25ae6139f533e1de31a525a680ca31dd428dfc576c4c07a3d20587a51"
+      },
+      "more": [
+        {
+          "photo": "process_muhallebi_3",
+          "photoKind": "Sunum örneği",
+          "caption": "Kasede muhallebi",
+          "photoCredit": {
+            "title": "Vanilla pudding (1129124791).jpg",
+            "artist": "Bryan Ochalla from Seattle, WA, USA",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Vanilla_pudding_(1129124791).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Vanilla_pudding_%281129124791%29.jpg/960px-Vanilla_pudding_%281129124791%29.jpg",
+            "sha256": "ad284a605b1d31b7c91219e398fd61814f6577a0d252b891e849b36a7a1bad1e"
+          }
+        }
+      ]
+    }
+  ],
+  "kek": [
+    {
+      "photo": "process_baklava_detail2",
+      "caption": "Tereyağını eritme",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Bowl of melted butter.jpg",
+        "artist": "Douglas P Perkins",
+        "license": "CC BY-SA 3.0",
+        "link": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_melted_butter.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bowl_of_melted_butter.jpg/960px-Bowl_of_melted_butter.jpg",
+        "sha256": "2ce06198f2834cfb103b24237a90872b1d1e4ca58d53aba7f55126e2997027be"
+      },
+      "more": [
+        {
+          "photo": "process_kek_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Havucu rendeleme",
+          "photoCredit": {
+            "title": "Grated carrot.jpg",
+            "artist": "Lablascovegmenu from London",
+            "license": "CC BY 2.0",
+            "link": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Grated_carrot.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Grated_carrot.jpg/960px-Grated_carrot.jpg",
+            "sha256": "f51a672707205ea6708576748bf67ce01cef9bd279aca0744f618655b4e6381f"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_kek_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Kalıba yayma",
+      "photoCredit": {
+        "title": "Vegan Carrot Cake Unbaked (4334384585).jpg",
+        "artist": "Veganbaking.net from USA",
+        "license": "CC BY-SA 2.0",
+        "link": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vegan_Carrot_Cake_Unbaked_(4334384585).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vegan_Carrot_Cake_Unbaked_%284334384585%29.jpg/960px-Vegan_Carrot_Cake_Unbaked_%284334384585%29.jpg",
+        "sha256": "e9aa056dc7ee27137eb46975e5ccb3e2a9fc0e0e2298d8ef8fec63b170fd7963"
+      },
+      "more": [
+        {
+          "photo": "process_kek_detail2",
+          "caption": "Pişmiş kekin iç dokusu",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Carrot cake 5.jpg",
+            "artist": "Gannu03",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Carrot_cake_5.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Carrot_cake_5.jpg/960px-Carrot_cake_5.jpg",
+            "sha256": "20eeeaaccca9e8f3d48d8e472490e385b582d0b7d234ca1f1fabd6006aa63ba7"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_kek_detail3",
+      "caption": "Kremanın kıvamı",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Cream Cheese Frosting (8696899667).jpg",
+        "artist": "Sheila Sund from Salem, United States",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cream_Cheese_Frosting_(8696899667).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cream_Cheese_Frosting_%288696899667%29.jpg/960px-Cream_Cheese_Frosting_%288696899667%29.jpg",
+        "sha256": "5ebcc929d66443bfc27a105badae0b933192b003b72137c2dc2a19fefe91948d"
+      },
+      "more": [
+        {
+          "photo": "process_kek_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Kremayla kaplama",
+          "photoCredit": {
+            "title": "Vegan Cream Cheese Frosting cake (5644396833).jpg",
+            "artist": "Veganbaking.net from USA",
+            "license": "CC BY-SA 2.0",
+            "link": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Vegan_Cream_Cheese_Frosting_cake_(5644396833).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Vegan_Cream_Cheese_Frosting_cake_%285644396833%29.jpg/960px-Vegan_Cream_Cheese_Frosting_cake_%285644396833%29.jpg",
+            "sha256": "2db5eb1cb3ea33f345890f4dafd951ba7430fd07236d3282390ffac3cbebb998"
+          }
+        }
+      ]
+    }
+  ],
+  "yunan": [
+    {
+      "photo": "process_yunan_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Domatesleri kesme",
+      "photoCredit": {
+        "title": "Sliced Tomatoes, Pepper, Onion and Vegetables.jpg",
+        "artist": "James Moore200",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sliced_Tomatoes,_Pepper,_Onion_and_Vegetables.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sliced_Tomatoes%2C_Pepper%2C_Onion_and_Vegetables.jpg/960px-Sliced_Tomatoes%2C_Pepper%2C_Onion_and_Vegetables.jpg",
+        "sha256": "57dfb85fcf066ab81a9c1482c0f2bef93557de93dc455062d5ed0c1f5845488b"
+      },
+      "more": [
+        {
+          "photo": "process_yunan_detail1",
+          "caption": "Halka kesilmiş salatalık",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Sliced Cucumber.jpg",
+            "artist": "Jyoti Khadka",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sliced_Cucumber.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sliced_Cucumber.jpg/960px-Sliced_Cucumber.jpg",
+            "sha256": "4af821cf88cce610ca8af5c8af779b269610e3604e73983511b21713764861fa"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_yunan_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Sebzelerle zeytini karıştırma",
+      "photoCredit": {
+        "title": "GreekSalad.jpg",
+        "artist": "en:User:Action st",
+        "license": "CC BY-SA 3.0",
+        "link": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:GreekSalad.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/88/GreekSalad.jpg",
+        "sha256": "fbf6b3fd730f209b800c1496121efa7e2a3ec9cc70d90670dfa0c014d3d0ffbd"
+      }
+    },
+    {
+      "photo": "process_yunan_3",
+      "photoKind": "Sunum örneği",
+      "caption": "Peynirle sunum",
+      "photoCredit": {
+        "title": "Greek Salad from Thessaloniki.jpg",
+        "artist": "Armineaghayan",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Greek_Salad_from_Thessaloniki.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Greek_Salad_from_Thessaloniki.jpg/960px-Greek_Salad_from_Thessaloniki.jpg",
+        "sha256": "f7516aedf631292293f706bb2d0ab9314c16cb9d5f640f9dfe2c51fbb935738b"
+      }
+    }
+  ],
+  "saksuka": [
+    {
+      "photo": "process_menemen_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Doğranmış biber",
+      "photoCredit": {
+        "title": "Chopped Green Bell Pepper.jpg",
+        "artist": "Alabama Extension",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopped_Green_Bell_Pepper.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chopped_Green_Bell_Pepper.jpg/960px-Chopped_Green_Bell_Pepper.jpg",
+        "sha256": "c5e387ae6e368e01eb1fcab29f454df3994a9c558a4a72aece23bc263506a78d"
+      },
+      "more": [
+        {
+          "photo": "process_bulgur_1",
+          "caption": "Tavada biber soteleme",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Sautee onions and peppers.jpg",
+            "artist": "Rootology",
+            "license": "CC BY-SA 3.0",
+            "link": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sautee_onions_and_peppers.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sautee_onions_and_peppers.jpg/960px-Sautee_onions_and_peppers.jpg",
+            "sha256": "01680dde2e5638dc62ad0770e2cc2b376b0de5e5e2394017e81a81d531e3c430"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_menemen_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Tavada domates sosu",
+      "photoCredit": {
+        "title": "Shakshuka sauce cooking.jpg",
+        "artist": "Joe Mahoney",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_sauce_cooking.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shakshuka_sauce_cooking.jpg/960px-Shakshuka_sauce_cooking.jpg",
+        "sha256": "e7b9a9c06253cd2a6f0dc5b86623d53d225dcc80aee9372547eade3cd8b1b3e3"
+      }
+    },
+    {
+      "photo": "process_saksuka_detail2",
+      "caption": "Yumurtaların ilk yerleşimi",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Cooking a menemen.jpg",
+        "artist": "E4024",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooking_a_menemen.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Cooking_a_menemen.jpg/960px-Cooking_a_menemen.jpg",
+        "sha256": "9f29a3089d192dcb7ac917ef1aa7525f839bb29b4e58341a84c2120edeccbc68"
+      },
+      "more": [
+        {
+          "photo": "process_saksuka_3",
+          "photoKind": "Teknik örneği",
+          "caption": "Sosta yumurta pişirme",
+          "photoCredit": {
+            "title": "Liat Portal for Foodie Disorder - Shakshuka with Cilantro.jpg",
+            "artist": "HaJunkiyada",
+            "license": "CC BY-SA 4.0",
+            "link": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Shakshuka_with_Cilantro.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liat_Portal_for_Foodie_Disorder_-_Shakshuka_with_Cilantro.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Shakshuka_with_Cilantro.jpg",
+            "sha256": "9237aeb2118cfafaa2e10c4ecdc2d1ae736b8f6364d1bed0d317a716c76226bc"
+          }
+        }
+      ]
+    }
+  ],
+  "pure": [
+    {
+      "photo": "process_pure_detail1",
+      "caption": "Soyulmuş patates",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Peeled Irish potatoes 01.jpg",
+        "artist": "Ssemmanda will",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peeled_Irish_potatoes_01.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Peeled_Irish_potatoes_01.jpg/960px-Peeled_Irish_potatoes_01.jpg",
+        "sha256": "824e5f8191533af5198e45d61e73be605e6196d0f710b2939864b78641a7cd02"
+      },
+      "more": [
+        {
+          "photo": "process_pure_1",
+          "photoKind": "Teknik örneği",
+          "caption": "Kesilmiş patatesler",
+          "photoCredit": {
+            "title": "20 Baby potatoes - young potatoes cleaned and cut before cooking - British cuisine.jpg",
+            "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+            "license": "CC BY 3.0",
+            "link": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg/960px-20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
+            "sha256": "3fce3a719163f80e957fb46f3925c711f68b3d127cead4c453ccb5ce000b1564"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_patatescorba_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Haşlama ve süzme",
+      "photoCredit": {
+        "title": "Boiling potatoes, enough for 12 (5299865427).jpg",
+        "artist": "benjgibbs",
+        "license": "CC BY 2.0",
+        "link": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boiling_potatoes,_enough_for_12_(5299865427).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Boiling_potatoes%2C_enough_for_12_%285299865427%29.jpg/960px-Boiling_potatoes%2C_enough_for_12_%285299865427%29.jpg",
+        "sha256": "85b1d9f99aad25346c11375c746a11b70676bafb0e74cc9406819ec0550d7ad4"
+      }
+    },
+    {
+      "photo": "process_pure_detail2",
+      "caption": "Patates ezici",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Potato masher.jpg",
+        "artist": "Lajmmoore",
+        "license": "CC BY-SA 4.0",
+        "link": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Potato_masher.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Potato_masher.jpg/960px-Potato_masher.jpg",
+        "sha256": "5e8fb775368fb88785828e708255af41be66560b0e4d8024cda74b1c5c642b4a"
+      },
+      "more": [
+        {
+          "photo": "process_pure_3",
+          "photoKind": "Doku örneği",
+          "caption": "Ezilmiş patatesin dokusu",
+          "photoCredit": {
+            "title": "MashedPotatoes.jpg",
+            "artist": "Renee Comet (photographer)",
+            "license": "Public domain",
+            "link": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:MashedPotatoes.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/MashedPotatoes.jpg/960px-MashedPotatoes.jpg",
+            "sha256": "31a6d1d58b96927561ef288bff9660c033b2878e0e5a36f353abfc5070515dd5"
+          }
+        }
+      ]
+    }
+  ],
+  "tzatziki": [
+    {
+      "photo": "process_tzatziki_1",
+      "photoKind": "Teknik örneği",
+      "caption": "Salatalığı soyma",
+      "photoCredit": {
+        "title": "Préparation d'un tzatzíki maison en mars 2020 (001).jpg",
+        "artist": "Benoît Prieur",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_(001).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28001%29.jpg/960px-Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28001%29.jpg",
+        "sha256": "a55745ff50edc3d0e1997b86c4095dc0ec4180073b3fd5cc6bb5b682629bafc1"
+      },
+      "more": [
+        {
+          "photo": "process_cacik_detail1",
+          "caption": "Küçük salatalık küpleri",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Chopped Cucumber.jpg",
+            "artist": "Alabama Extension",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Chopped_Cucumber.jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chopped_Cucumber.jpg/960px-Chopped_Cucumber.jpg",
+            "sha256": "e695f2bf18598f68a3a55ea694780071b056703cdf7b0a02824106513a5e6427"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tzatziki_2",
+      "photoKind": "Teknik örneği",
+      "caption": "Yoğurt ekleme",
+      "photoCredit": {
+        "title": "Préparation d'un tzatzíki maison en mars 2020 (003).jpg",
+        "artist": "Benoît Prieur",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_(003).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28003%29.jpg/960px-Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28003%29.jpg",
+        "sha256": "8514f9d19c287c5eb0d21012cb875b91cddc57046afd107a9d827982eacc3ae4"
+      },
+      "more": [
+        {
+          "photo": "process_tzatziki_detail2",
+          "caption": "Yoğurt eklenmiş karışım",
+          "photoKind": "Ayrıntı örneği",
+          "photoCredit": {
+            "title": "Préparation d'un tzatzíki maison en mars 2020 (004).jpg",
+            "artist": "Benoît Prieur",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_(004).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28004%29.jpg/960px-Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28004%29.jpg",
+            "sha256": "6878b642ed515de89a5701d83f0bdf09ff7720450f1455014601a01452dac788"
+          }
+        }
+      ]
+    },
+    {
+      "photo": "process_tzatziki_detail3",
+      "caption": "Otların dağılımı",
+      "photoKind": "Ayrıntı örneği",
+      "photoCredit": {
+        "title": "Préparation d'un tzatzíki maison en mars 2020 (005).jpg",
+        "artist": "Benoît Prieur",
+        "license": "CC0",
+        "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_(005).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28005%29.jpg/960px-Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28005%29.jpg",
+        "sha256": "b6c40f1949afbf5d445df9343ba18cb132389192154b6ee8a3dbffcf65f05944"
+      },
+      "more": [
+        {
+          "photo": "process_tzatziki_3",
+          "photoKind": "Doku örneği",
+          "caption": "Karıştırılmış tzatziki",
+          "photoCredit": {
+            "title": "Préparation d'un tzatzíki maison en mars 2020 (006).jpg",
+            "artist": "Benoît Prieur",
+            "license": "CC0",
+            "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_(006).jpg",
+            "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28006%29.jpg/960px-Pr%C3%A9paration_d%27un_tzatz%C3%ADki_maison_en_mars_2020_%28006%29.jpg",
+            "sha256": "b968a8fdf9a99013a9801ac14a20664e01eef6859b38f6d8a18746b3397782e4"
+          }
+        }
+      ]
+    }
+  ]
+}
